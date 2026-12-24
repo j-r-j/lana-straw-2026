@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=850"/>
 <link rel="icon" href="favicon.ico" sizes="16x16">
 <title>The 2026 Ledger &#183; Lana Straw Weekly &#183; The 2026 Volume</title>
-<meta name="description" content="Every issue of Lana Straw Weekly&#x27;s 2026 season in one volume, through Week 13. Latest: El Precio de Jefferson"/>
+<meta name="description" content="Every issue of Lana Straw Weekly&#x27;s 2026 season in one volume, through Week 14. Latest: Who&#x27;s Up, Who&#x27;s Down"/>
 <link rel="canonical" href="https://j-r-j.github.io/lana-straw-2026/"/>
 <meta name="theme-color" content="#8a1a28"/>
 <meta property="og:type" content="article"/>
 <meta property="og:site_name" content="Lana Straw Weekly"/>
 <meta property="og:url" content="https://j-r-j.github.io/lana-straw-2026/"/>
 <meta property="og:title" content="The 2026 Ledger"/>
-<meta property="og:description" content="Every issue of Lana Straw Weekly&#x27;s 2026 season in one volume, through Week 13. Latest: El Precio de Jefferson"/>
+<meta property="og:description" content="Every issue of Lana Straw Weekly&#x27;s 2026 season in one volume, through Week 14. Latest: Who&#x27;s Up, Who&#x27;s Down"/>
 <meta property="og:image" content="https://j-r-j.github.io/lana-straw-2026/og-image.jpg"/>
 <meta property="og:image:type" content="image/jpeg"/>
 <meta property="og:image:width" content="1200"/>
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="Lana Straw Weekly season volume"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="The 2026 Ledger"/>
-<meta name="twitter:description" content="Every issue of Lana Straw Weekly&#x27;s 2026 season in one volume, through Week 13. Latest: El Precio de Jefferson"/>
+<meta name="twitter:description" content="Every issue of Lana Straw Weekly&#x27;s 2026 season in one volume, through Week 14. Latest: Who&#x27;s Up, Who&#x27;s Down"/>
 <meta name="twitter:image" content="https://j-r-j.github.io/lana-straw-2026/og-image.jpg"/>
 <script type="application/ld+json">
 {
@@ -44,7 +44,7 @@
     {
      "@type": "PublicationIssue",
      "issueNumber": "2",
-     "name": "Maybe You Should Make Sume Trades?",
+     "name": "Maybe You Should Make Some Trades?",
      "datePublished": "2026-09-23",
      "url": "https://j-r-j.github.io/lana-straw-week2-2026/"
     },
@@ -124,6 +124,13 @@
      "name": "El Precio de Jefferson",
      "datePublished": "2026-12-09",
      "url": "https://j-r-j.github.io/lana-straw-week13-2026/"
+    },
+    {
+     "@type": "PublicationIssue",
+     "issueNumber": "14",
+     "name": "Who's Up, Who's Down",
+     "datePublished": "2026-12-16",
+     "url": "https://j-r-j.github.io/lana-straw-week14-2026/"
     }
    ]
   }
@@ -248,6 +255,11 @@ html, body {
   width: max-content;
   min-width: 100%;
   padding: 12px 12px 48px;
+}
+@media (max-width: 900px) {
+  html, body { overflow-x: clip; }
+  .rack { width: 100%; min-width: 0; max-width: 100%; overflow: hidden; }
+  .sheet { zoom: calc(100vw / 8.5in); }
 }
 .sheet {
   width: 8.5in;
@@ -1182,9 +1194,9 @@ figcaption .cred { color: var(--gold); font-weight: 600; }
 .vol-foot { font-family: Helvetica Neue, Helvetica, Arial, sans-serif; font-size: 8pt; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: rgba(243,238,228,.6); border-top: 1px solid rgba(243,238,228,.25); padding-top: 8px; }
 .vol-toc { margin-top: .14in; }
 .vol-row { display: grid; grid-template-columns: .7in 1fr .9in; gap: 12px; align-items: baseline; padding: 1px 0; border-bottom: 1px solid var(--rule); }
-.vol-row .vr-wk { font-family: Helvetica Neue, Helvetica, Arial, sans-serif; font-size: 17pt; font-weight: 900; color: var(--crimson); letter-spacing: -.02em; }
-.vol-row .vr-t b { display: block; font-size: 12.5pt; line-height: 1; }
-.vol-row .vr-t span { font-family: Helvetica Neue, Helvetica, Arial, sans-serif; font-size: 7.5pt; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.vol-row .vr-wk { font-family: Helvetica Neue, Helvetica, Arial, sans-serif; font-size: 13pt; line-height: 1; font-weight: 900; color: var(--crimson); letter-spacing: -.02em; }
+.vol-row .vr-t b { display: block; font-size: 11.5pt; line-height: 1; }
+.vol-row .vr-t span { font-family: Helvetica Neue, Helvetica, Arial, sans-serif; line-height: 1.2; font-size: 7pt; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .vol-row .vr-p { text-align: right; font-family: Helvetica Neue, Helvetica, Arial, sans-serif; font-weight: 800; font-variant-numeric: tabular-nums; }
 .vol-grid.nl { grid-template-columns: repeat(2, 1fr); }
 .vol-grid.nl .vol-tile { height: 4.1in; }
@@ -3844,6 +3856,909 @@ table.stand .tg { font-family: Georgia, serif; font-style: italic; font-weight: 
 .page.w13 .exclusiva .ex-plan small, .page.w13 .exclusiva .ex-step small { display: block; font-family: Helvetica Neue, Helvetica, Arial, sans-serif; font-size: var(--t-label); font-weight: 900; letter-spacing: .14em; text-transform: uppercase; color: #c0105f; margin-bottom: 2px; }
 .page.w13 .fortune .finline { margin-left: var(--s3); }
 
+/* ===== Week 14 ===== */
+/* Week 14: .cover.updn, a two-deck league portrait: .ud-up = the seven playoff teams, .ud-cut = the cut line, .ud-dn = the relegation five, .ud-nu/.ud-nd = name tags */
+.page.w14.updn{position:relative;overflow:hidden;background:#0b1530;color:#fff}
+.page.w14.updn>div{position:absolute}
+.page.w14.updn img{display:block;position:absolute;max-width:none}
+.page.w14.updn .ud-up{left:0;top:0;width:816px;height:680px;overflow:hidden}
+.page.w14.updn .ud-up img{left:0;top:-108px}
+.page.w14.updn .ud-dn{left:0;top:708px;width:816px;height:306px;overflow:hidden}
+.page.w14.updn .ud-dn img{left:0;top:-50px}
+.page.w14.updn .ud-top{left:0;right:0;top:0;height:30px;padding:0 26px;background:#b3202a;display:flex;justify-content:space-between;align-items:center;font:700 14px Arial,sans-serif}
+.page.w14.updn .ud-mast{left:26px;right:26px;top:34px;display:flex;justify-content:space-between;align-items:baseline;color:#10204a}
+.page.w14.updn .ud-mast b{font:900 66px/1 Didot,Georgia,serif;letter-spacing:-.02em}
+.page.w14.updn .ud-mast em{font:900 46px/1 Impact,sans-serif;color:#b3202a;font-style:normal}
+.page.w14.updn .ud-hed{left:26px;top:101px;white-space:nowrap;font:400 53px/1 Impact,sans-serif;text-transform:uppercase;color:#b3202a;text-shadow:0 2px 0 #fff,2px 0 0 #fff,-2px 0 0 #fff,0 -2px 0 #fff}
+.page.w14.updn .ud-nu,.page.w14.updn .ud-nd{left:0;right:0;height:0}
+.page.w14.updn .ud-nu b,.page.w14.updn .ud-nd b{position:absolute;transform:translateX(-50%)}
+.page.w14.updn .ud-nu{top:650px}
+.page.w14.updn .ud-nd{top:987px}
+.page.w14.updn .ud-nu b,.page.w14.updn .ud-nd b{background:#fffdf6;color:#1b1a17;font:900 12px/1 Arial,sans-serif;padding:5px 7px;white-space:nowrap}
+.page.w14.updn .ud-nu b.st{background:#f2c230;font-size:18px;padding:5px 10px;margin-top:-5px}
+.page.w14.updn .ud-nd b{background:#1b1a17;color:#f4efe3;font-size:14px}
+.page.w14.updn .ud-cut{left:0;right:0;top:680px;height:28px;background:#b3202a;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font:900 17px Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.page.w14.updn .ud-in{left:0;right:0;bottom:0;height:42px;padding:0 26px;background:#f2c230;color:#1b1a17;display:flex;justify-content:space-between;align-items:center;font:800 15px Arial,sans-serif}
+.page.w14.updn .ud-in b{display:inline-block;margin-right:7px;padding:1px 8px;background:#1b1a17;color:#f2c230}
+/* Week 14: .cl-g (page 2, "The Cut Line": every Premier team above or below one red line. .in = a playoff seed, .cut = the line, .ou = a relegation team with its carried points, .mug = the booking photo, .rob = first out vs last in, .cl-c = contents strip) */
+.page.w14.p-letter{background:#f4efe3}
+.page.w14.p-letter .runhead .sec{color:#b3202a}
+.page.w14.p-letter .cl-h h1{margin:0;font:900 68px/.95 Georgia,serif;letter-spacing:-.03em}
+.page.w14.p-letter .cl-h p{margin:8px 0 12px;font:italic 19px/1.25 Georgia,serif}
+.page.w14.p-letter .cl-g{display:grid;grid-template-columns:1fr 292px;column-gap:20px}
+.page.w14.p-letter .cl-t{font:900 14px/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff;padding:9px 10px}
+.page.w14.p-letter .cl-t.g{background:#2f7a3d}
+.page.w14.p-letter .cl-t.r{background:#1b1a17}
+.page.w14.p-letter .in{display:grid;grid-template-columns:34px 1fr auto;column-gap:8px;align-items:center;border-bottom:1px solid #b9ad92;padding:7.5px 10px 7.5px 4px}
+.page.w14.p-letter .in i{grid-row:1 / 3;font:900 32px/1 Arial,sans-serif;font-style:normal;text-align:center;color:#2f7a3d}
+.page.w14.p-letter .in b{font:900 19px/1.1 Georgia,serif}
+.page.w14.p-letter .in u{text-decoration:none;font:800 16px/1 Arial,sans-serif}
+.page.w14.p-letter .in em{grid-column:2 / 4;font:italic 14px/1.2 Georgia,serif;color:#4d463b}
+.page.w14.p-letter .in.lk{background:#f6e3a0}
+.page.w14.p-letter .cut{height:0;border-top:7px solid #b3202a;margin:15px -8px 15px;position:relative;text-align:center}
+.page.w14.p-letter .cut span{position:relative;top:-15px;display:inline-block;background:#b3202a;color:#fff;font:900 13px/1 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px}
+.page.w14.p-letter .cl-n{margin:7px 0 5px;font:14px/1.3 Georgia,serif}
+.page.w14.p-letter .ou i{color:#b3202a;font-size:26px}
+.page.w14.p-letter .mug{position:relative;margin:0 8px 0 2px;background:#fffdf6;border:1px solid #b9ad92;box-shadow:3px 4px 0 rgba(27,26,23,.25);padding:9px 9px 10px;text-align:center;transform:rotate(1deg)}
+.page.w14.p-letter .mug img{display:block}
+.page.w14.p-letter .mug span{position:absolute;left:67px;top:187px;width:146px;height:73px;display:flex;flex-direction:column;justify-content:center;font:900 36px/.95 Arial,sans-serif;letter-spacing:-.02em}
+.page.w14.p-letter .mug span br{display:none}
+.page.w14.p-letter .cl-t small{float:right;font:800 12px/1.1 Arial,sans-serif;letter-spacing:0;text-transform:none;color:#f6e3a0}
+.page.w14.p-letter .mug small{font:900 20px/1 Arial,sans-serif;color:#b3202a;letter-spacing:0;margin-top:4px}
+.page.w14.p-letter .mq{margin:16px 0 14px;text-align:center}
+.page.w14.p-letter .mq q{display:block;font:italic 900 31px/1.05 Georgia,serif;color:#b3202a}
+.page.w14.p-letter .mq span{display:block;margin-top:5px;font:800 11px/1.2 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.page.w14.p-letter .cl-c{border-top:4px solid #1b1a17;padding-top:4px}
+.page.w14.p-letter .cl-c div{display:grid;grid-template-columns:34px 1fr;align-items:baseline;border-bottom:1px solid #b9ad92;padding:6px 0}
+.page.w14.p-letter .cl-c b{font:900 20px/1 Arial,sans-serif;color:#b3202a}
+.page.w14.p-letter .cl-c span{font:800 14px/1.15 Arial,sans-serif}
+/* Week 14: .p-ransom (The Kicker Ransom, pages 3-4): .fork = the two-outcome stakes board, .hostage = a hostage profile card with a drawn kicker, .ladder = the demand ladder (one .rg rung per price, .dir = sit/play chip), .idea = the instigator card, .victim = the Hineys' statement, .climb = the points climb chart on a night field (.fl = numbered quote flags, .pay = Boom's demand), .rcpt = the final ransom receipt, .thanks = the closing exchange */
+.page.w14.p-ransom{--paper:#f4efe3;--ink:#1b1a17;--crimson:#b3202a;background:#f4efe3;color:#1b1a17}
+.page.w14.p-ransom .runhead{font-size:11px;border-bottom:2px solid #1b1a17;margin-bottom:14px}
+.page.w14.p-ransom .folio{font-size:11px}
+.page.w14.p-ransom .flow{gap:14px}
+.page.w14.p-ransom .flow>.spacer{margin-top:-14px}
+.page.w14.p-ransom .kicker{font-size:11px;letter-spacing:.16em;color:#b3202a;margin:0 0 4px}
+.page.w14.p-ransom h1.hed{font-size:54px;line-height:1;margin:0 0 6px;white-space:nowrap}
+.page.w14.p-ransom .dek{font-size:17px;line-height:1.3;font-style:italic;color:#1b1a17;margin:0;max-width:none}
+.page.w14.p-ransom .who{display:block;font:800 11px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b3202a;margin-top:3px}
+/* stakes board */
+.page.w14.p-ransom .fork{display:grid;grid-template-columns:1fr 1fr;border:3px solid #1b1a17;background:#1b1a17;gap:3px}
+.page.w14.p-ransom .fork .fk-h{grid-column:1/-1;background:#1b1a17;color:#f4efe3;text-align:center;font:800 12px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:6px 0 4px}
+.page.w14.p-ransom .fork .fk-h b{color:#f2c230}
+.page.w14.p-ransom .fork .fk{background:#f4efe3;padding:7px 8px 8px;text-align:center}
+.page.w14.p-ransom .fork .fk.lose{background:#b3202a;color:#fff}
+.page.w14.p-ransom .fork .fk small{display:block;font:800 12px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.page.w14.p-ransom .fork .fk b{display:block;font:900 23px/1.08 Georgia,serif;margin:3px 0 2px}
+.page.w14.p-ransom .fork .fk span{display:block;font:italic 14px/1.25 Georgia,serif}
+/* hostage + ladder row */
+.page.w14.p-ransom .hrow{display:grid;grid-template-columns:222px 1fr;gap:18px;padding-left:8px;align-items:stretch}
+.page.w14.p-ransom .hostage{background:#fffdf6;border:1px solid #b9ad92;box-shadow:3px 4px 0 rgba(27,26,23,.25);padding:10px 12px 10px;transform:rotate(-1deg);position:relative}
+.page.w14.p-ransom .hostage:before{content:"";position:absolute;left:50%;top:-11px;width:96px;height:22px;margin-left:-48px;background:rgba(242,194,48,.85);transform:rotate(2deg)}
+.page.w14.p-ransom .hostage h3{margin:0 0 6px;font:900 22px/1 Impact,"Helvetica Neue",sans-serif;letter-spacing:.06em;text-align:center;color:#b3202a}
+.page.w14.p-ransom .hostage svg{display:block;width:100%;height:168px;background:#d8cfb8}
+.page.w14.p-ransom .hostage dl{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:0 8px;font-family:"Courier New",monospace}
+.page.w14.p-ransom .hostage dt{font:800 11px/1.9 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6a6257;border-bottom:1px dotted #b9ad92}
+.page.w14.p-ransom .hostage dd{margin:0;font:700 14px/1.5 "Courier New",monospace;border-bottom:1px dotted #b9ad92}
+.page.w14.p-ransom .ladder{border:3px solid #1b1a17;background:#fffdf6;display:flex;flex-direction:column}
+.page.w14.p-ransom .ladder .ld-h{background:#1b1a17;color:#f4efe3;padding:6px 12px 5px;display:flex;justify-content:space-between;align-items:baseline;font:800 12px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.page.w14.p-ransom .ladder .ld-h em{font:italic 700 13px Georgia,serif;letter-spacing:0;text-transform:none;color:#f2c230}
+.page.w14.p-ransom .rg{flex:1 1 auto;display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;padding:5px 12px 5px 10px;border-top:1px solid #b9ad92}
+.page.w14.p-ransom .rg:nth-child(2){border-top:0}
+.page.w14.p-ransom .rg .amt{font:900 36px/1 Impact,"Helvetica Neue",sans-serif;text-align:center;padding:4px 0 3px;background:#1b1a17;color:#f4efe3;transform:rotate(-3deg);box-shadow:2px 2px 0 rgba(0,0,0,.3)}
+.page.w14.p-ransom .rg:nth-child(3) .amt{background:#f2c230;color:#1b1a17;transform:rotate(2deg);font-family:Georgia,serif}
+.page.w14.p-ransom .rg:nth-child(4) .amt{background:#b3202a;color:#fff;transform:rotate(-1.5deg);font-family:"Courier New",monospace}
+.page.w14.p-ransom .rg:nth-child(5) .amt{background:#fff;color:#1b1a17;border:2px solid #1b1a17;transform:rotate(3deg);font-family:Didot,Georgia,serif}
+.page.w14.p-ransom .rg:nth-child(6) .amt{background:#f4efe3;color:#b3202a;border:2px dashed #b3202a;transform:rotate(-2deg)}
+.page.w14.p-ransom .rg .dir{display:inline-block;font:800 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:3px 6px 2px;background:#1b1a17;color:#f4efe3;margin-right:6px}
+.page.w14.p-ransom .rg .dir.sit{background:#b3202a}
+.page.w14.p-ransom .rg .lab{display:block;white-space:nowrap;text-transform:none;letter-spacing:0;font:800 16px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#1b1a17}
+.page.w14.p-ransom .rg .lab b{background:#1b1a17;color:#f4efe3;padding:1px 5px 0;letter-spacing:.06em}
+.page.w14.p-ransom .rg .lab b.sit{background:#b3202a}
+.page.w14.p-ransom .rg q{display:block;quotes:none;font:italic 700 17px/1.2 Georgia,serif;margin-top:3px}
+/* instigator + victim */
+.page.w14.p-ransom .brow{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+.page.w14.p-ransom .idea{background:#1b1a17;color:#f4efe3;padding:10px 14px 12px;position:relative}
+.page.w14.p-ransom .idea small,.page.w14.p-ransom .victim small{display:block;font:800 11px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f2c230;margin-bottom:5px}
+.page.w14.p-ransom .idea p{margin:0;font:italic 700 21px/1.18 Georgia,serif}
+.page.w14.p-ransom .idea .who{color:#f2c230}
+.page.w14.p-ransom .idea .gain{margin-top:8px;display:inline-block;background:#f2c230;color:#1b1a17;font:900 13px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px 4px;transform:rotate(-1.5deg)}
+.page.w14.p-ransom .idea p.sm{font-size:17px;margin-top:9px;font-weight:400}
+.page.w14.p-ransom .victim{border:3px solid #b3202a;background:#fffdf6;padding:10px 14px 12px}
+.page.w14.p-ransom .victim small{color:#b3202a}
+.page.w14.p-ransom .victim p{margin:0;font:900 26px/1.1 Georgia,serif;color:#b3202a}
+.page.w14.p-ransom .victim p+p{margin-top:6px;color:#1b1a17;font-size:22px}
+.page.w14.p-ransom .victim p.sm{font:italic 15px/1.25 Georgia,serif;color:#1b1a17;margin-top:8px}
+/* page 4: climb chart */
+.page.w14.p-ransom .climb{position:relative;height:314px;background:#15171c;color:#f4efe3;overflow:hidden}
+.page.w14.p-ransom .climb svg{position:absolute;left:0;top:0;width:704px;height:314px;display:block}
+.page.w14.p-ransom .climb .cl-h{position:absolute;left:0;right:0;top:0;height:28px;background:#b3202a;display:flex;justify-content:space-between;align-items:center;padding:0 12px;font:800 12px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.page.w14.p-ransom .climb .cl-h em{font:italic 700 13px Georgia,serif;letter-spacing:0;text-transform:none;color:#f2c230}
+.page.w14.p-ransom .climb .fl{position:absolute;font:italic 15px/1.22 Georgia,serif}
+.page.w14.p-ransom .climb .fl b.n,.page.w14.p-ransom .climb .n{display:inline-block;width:20px;height:20px;border-radius:50%;background:#f2c230;color:#1b1a17;font:900 13px/20px "Helvetica Neue",Helvetica,Arial,sans-serif;text-align:center;font-style:normal;margin-right:6px;vertical-align:1px}
+.page.w14.p-ransom .climb .fl .who{color:#f2c230;margin-top:2px}
+.page.w14.p-ransom .climb .pay{position:absolute;left:196px;top:36px;width:270px}
+.page.w14.p-ransom .climb .pay p{margin:0;font:italic 15px/1.2 Georgia,serif}
+.page.w14.p-ransom .climb .pay .big{font:900 40px/1 Impact,"Helvetica Neue",sans-serif;font-style:normal;color:#f2c230;letter-spacing:.01em;margin-top:6px;text-transform:none}
+.page.w14.p-ransom .climb .pay .mid{font:900 23px/1.1 Impact,"Helvetica Neue",sans-serif;font-style:normal;color:#fff;margin-top:6px}
+.page.w14.p-ransom .climb .pay .who{color:#f2c230}
+.page.w14.p-ransom .climb .end{position:absolute;right:14px;top:36px;text-align:right;font:800 11px/1.25 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#f4efe3}
+.page.w14.p-ransom .climb .end b{display:block;font:900 30px/1.05 Impact,"Helvetica Neue",sans-serif;color:#f2c230;letter-spacing:0}
+.page.w14.p-ransom .climb .line{position:absolute;left:12px;font:800 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ff6b74}
+/* page 4: receipt row */
+.page.w14.p-ransom .prow{display:grid;grid-template-columns:290px 1fr;gap:22px;padding-left:6px;align-items:stretch}
+.page.w14.p-ransom .rcpt{background:#fffdf6;padding:12px 16px 14px;font:700 17px/1.6 "Courier New",monospace;box-shadow:3px 4px 0 rgba(27,26,23,.25);transform:rotate(-1deg);border-top:6px dotted #f4efe3;border-bottom:6px dotted #f4efe3;position:relative}
+.page.w14.p-ransom .rcpt h3{margin:0;text-align:center;font:900 18px/1.15 "Courier New",monospace;letter-spacing:.04em}
+.page.w14.p-ransom .rcpt .sub{text-align:center;font-size:13px;letter-spacing:.08em;padding-bottom:6px}
+.page.w14.p-ransom .rcpt .r{display:flex;justify-content:space-between;gap:8px}
+.page.w14.p-ransom .rcpt .r span:first-child{flex:1 1 auto;overflow:hidden;white-space:nowrap}
+.page.w14.p-ransom .rcpt .tot{border-bottom:2px dashed #1b1a17;margin:5px 0;padding:6px 0 5px;font-size:25px;font-weight:900;color:#b3202a;line-height:1.2}
+.page.w14.p-ransom .rcpt .ft{text-align:center;font-size:12px;letter-spacing:.06em;margin-top:6px;border-top:2px dashed #1b1a17;padding-top:5px}
+.page.w14.p-ransom .rcpt .stamp{margin:10px auto 8px;width:230px;border:3px solid #b3202a;color:#b3202a;font:900 14px/1.05 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:6px 4px 4px;transform:rotate(-3deg);text-align:center;background:rgba(255,253,246,.8)}
+.page.w14.p-ransom .side{display:flex;flex-direction:column;gap:6px;justify-content:center}
+.page.w14.p-ransom .thanks .b{background:#1b1a17;color:#f4efe3;padding:8px 14px 9px;border-radius:16px 16px 16px 3px;display:inline-block;white-space:nowrap;font:900 28px/1.05 Georgia,serif}
+.page.w14.p-ransom .thanks .b.r{background:#f2c230;color:#1b1a17;border-radius:16px 16px 3px 16px}
+.page.w14.p-ransom .thanks .l2{text-align:right;margin-top:8px}
+.page.w14.p-ransom .thanks .who{margin-top:4px}
+.page.w14.p-ransom .note{font:18px/1.36 Georgia,serif;margin:0;border-top:3px solid #f2c230;padding-top:6px;margin-left:40px}
+.page.w14.p-ransom .note b{color:#b3202a}
+.page.w14.p-ransom .tape{display:grid;grid-template-columns:1fr 1fr;border:3px solid #1b1a17;background:#fffdf6;text-align:center}
+.page.w14.p-ransom .tape div{padding:6px 6px 7px}
+.page.w14.p-ransom .tape div+div{border-left:3px solid #1b1a17}
+.page.w14.p-ransom .tape small{display:block;font:800 11px/1.25 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.page.w14.p-ransom .tape b{display:block;font:900 34px/1.05 Impact,"Helvetica Neue",sans-serif}
+.page.w14.p-ransom .tape div:first-child b{color:#b3202a}
+.page.w14.p-ransom .bed{border-left:5px solid #b3202a;padding:2px 0 2px 10px}
+.page.w14.p-ransom .bed p{margin:0;font:italic 700 17px/1.22 Georgia,serif}
+.page.w14.p-ransom .shout{background:#f2c230;margin:0 5px;padding:7px 14px 8px;text-align:center;transform:rotate(-.6deg);box-shadow:3px 4px 0 rgba(27,26,23,.3)}
+.page.w14.p-ransom .shout p{margin:0;white-space:nowrap;font:900 52px/1 Impact,"Helvetica Neue",sans-serif;letter-spacing:.01em;color:#1b1a17}
+.page.w14.p-ransom .shout .who{color:#1b1a17}
+.page.w14.p-ransom.p-ransom2 h1.hed{font-size:50px}
+.page.w14.p-ransom.p-ransom2 .flow{gap:13px}
+.page.w14.p-ransom.p-ransom2 .flow>.spacer{margin-top:-13px}
+.page.w14.p-ransom .climb .final{position:absolute;right:12px;bottom:10px;display:flex;gap:14px;align-items:baseline;border:2px solid #f4efe3;padding:5px 10px 4px;font:800 12px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.page.w14.p-ransom .climb .final small{font-size:11px;color:#f2c230;letter-spacing:.16em}
+.page.w14.p-ransom .climb .final b{font:900 22px/1 Impact,"Helvetica Neue",sans-serif;letter-spacing:0;color:#f2c230;margin-left:3px}
+.page.w14.p-ransom .ladder,.page.w14.p-ransom .rg>div{min-width:0}
+.page.w14.p-ransom .ld-h em{white-space:nowrap}
+/* Week 14: .p-ransom round 3 (.by = the speaker after a price-row quote, .fk-why = the points line under the stakes board, the receipt as the page 4 hero) */
+.page.w14.p-ransom .rg q{display:inline;font-size:16px}
+.page.w14.p-ransom .rg .by{display:inline-block;margin-left:7px;font:800 11px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b3202a;white-space:nowrap}
+.page.w14.p-ransom .fork .fk-why{grid-column:1/-1;background:#fffdf6;text-align:center;font:15px/1.3 Georgia,serif;padding:5px 8px 5px}
+.page.w14.p-ransom .fork .fk-why b{color:#b3202a}
+.page.w14.p-ransom .climb .pay{left:104px;top:36px;width:300px}
+.page.w14.p-ransom.p-ransom2 .flow{gap:18px}
+.page.w14.p-ransom.p-ransom2 .flow>.spacer{margin-top:-18px}
+.page.w14.p-ransom .prow{grid-template-columns:372px 1fr;gap:24px;padding-left:8px}
+.page.w14.p-ransom .rcpt{padding:20px 24px 20px;font:700 22px/1.75 "Courier New",monospace}
+.page.w14.p-ransom .rcpt h3{font:900 25px/1.15 "Courier New",monospace}
+.page.w14.p-ransom .rcpt .sub{font-size:16px;padding:4px 0 10px;border-bottom:2px dashed #1b1a17}
+.page.w14.p-ransom .rcpt .tot{margin:10px 0;padding:8px 0 8px;font-size:38px}
+.page.w14.p-ransom .rcpt .stamp{margin:18px auto 14px;width:290px;font-size:20px;padding:9px 4px 7px;border-width:4px}
+.page.w14.p-ransom .rcpt .ft{font-size:15px;margin-top:12px;padding-top:10px}
+.page.w14.p-ransom .side{justify-content:space-between;gap:14px;padding:6px 0}
+.page.w14.p-ransom .thanks .b{font-size:22px;padding:9px 13px 10px}
+.page.w14.p-ransom .thanks .l2{margin-top:14px}
+.page.w14.p-ransom .note{font:19px/1.36 Georgia,serif;margin-left:0}
+.page.w14.p-ransom .prow{grid-template-columns:352px 1fr}
+.page.w14.p-ransom .rcpt{padding:16px 22px 16px;line-height:1.55}
+.page.w14.p-ransom .rcpt .stamp{margin:14px auto 10px;width:280px}
+.page.w14.p-ransom .thanks .b{font-size:21px}
+.page.w14.p-ransom .thanks .who{letter-spacing:.08em}
+.page.w14.p-ransom .tale{display:grid;grid-template-columns:1.5fr 1fr;border-top:3px solid #1b1a17;border-bottom:3px solid #1b1a17;text-align:center}
+.page.w14.p-ransom .tale div{padding:6px 0 6px}
+.page.w14.p-ransom .tale div+div{border-left:3px solid #1b1a17}
+.page.w14.p-ransom .tale b{display:block;font:900 44px/1 Impact,"Helvetica Neue",sans-serif;color:#b3202a}
+.page.w14.p-ransom .tale div+div b{color:#1b1a17}
+.page.w14.p-ransom .tale small{display:block;font:800 11px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.page.w14.p-ransom .note{border-top:0;padding-top:0;font-size:18px}
+.page.w14.p-ransom .victim p{font-size:24px}
+.page.w14.p-ransom.p-ransom2 .flow{gap:14px}
+.page.w14.p-ransom.p-ransom2 .flow>.spacer{margin-top:-14px}
+.page.w14.p-ransom .rcpt{line-height:1.42}
+.page.w14.p-ransom .tale b{font-size:38px}
+.page.w14.p-ransom .side{gap:10px;padding:2px 0}
+.page.w14.p-ransom .rcpt h3{font-size:21px;white-space:nowrap}
+.page.w14.p-ransom .rcpt .tot{font-size:31px}
+.page.w14.p-ransom .rcpt{line-height:1.6}
+.page.w14.p-ransom .note{font-size:19px}
+.page.w14.p-ransom .tale b{font-size:46px}
+.page.w14.p-ransom .tale div{padding:10px 0 9px}
+
+.page.w14.p-ransom .hpic{position:relative;width:204px;height:255px;margin:0 auto}
+.page.w14.p-ransom .hpic img{display:block}
+.page.w14.p-ransom .hpic span{position:absolute;left:39px;top:84px;width:70px;height:44px;display:flex;align-items:center;justify-content:center;text-align:center;font:900 16px/1.02 'Marker Felt','Bradley Hand',cursive;color:#1b1a17}
+.page.w14.p-ransom .freed{display:block}
+.page.w14.p-ransom .hostage{padding:8px 12px 6px}
+.page.w14.p-ransom .hostage dl{margin-top:4px}
+.page.w14.p-ransom .hostage h3{margin-bottom:4px}
+.page.w14.p-ransom .side .note{font-size:18px;line-height:1.3;margin:0}
+.page.w14.p-ransom .hostage dd{line-height:1.35}
+.page.w14.p-ransom .hostage dt{line-height:1.7}
+
+.page.w14.p-ransom .fk-why{font-size:15px}
+
+.page.w14.p-ransom1 .gh{background:#1b1a17;color:#fffdf6;font:900 15px/1 Arial,sans-serif;padding:9px 12px}
+.page.w14.p-ransom1 .gh b{color:#f2c230}
+.page.w14.p-ransom1 .gh.sit{background:#b3202a}
+.page.w14.p-ransom1 .rg .lab i{font:800 11px/1 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#b3202a;margin-left:6px}
+.page.w14.p-ransom1 .rg:nth-child(4) .amt{background:#f4efe3;color:#b3202a;border:2px dashed #b3202a;transform:rotate(-2deg);font-family:Impact,sans-serif}
+.page.w14.p-ransom1 .rg:nth-child(6) .amt{background:#b3202a;color:#fff;border:0;transform:rotate(-1.5deg);font-family:"Courier New",monospace}
+.page.w14.p-ransom1 .rg:nth-child(7) .amt{background:#fff;color:#1b1a17;border:2px solid #1b1a17;transform:rotate(3deg);font-family:Didot,Georgia,serif}
+
+.page.w14.p-ransom1 .victim p{font-size:21px}
+.page.w14.p-ransom1 .victim p+p{font-size:18px}
+.page.w14.p-ransom1 .victim p.sm{font:900 23px/1.05 Georgia,serif;color:#1b1a17;background:#f2c230;margin:9px -14px -12px;padding:7px 14px 9px}
+.page.w14.p-ransom1 .victim p.sm i{display:block;font:800 11px/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+/* Week 14: .p-seven (Rumpled Fourskin and the Seven Points, page 5): .ncert = a full-width name-change certificate on parchment that is also the page headline (.c-name the new name, .c-min three columns of the real exchange, .seal, .sig), .bound = the Playoff Bound picture, .side = the poster's line plus one drawn horseshoe, .seven = the seven-point rule (.badge a round +7, .sv the rule line and quotes, no boxes) */
+.page.w14.p-seven{--paper:#f4efe3;--ink:#1b1a17;--crimson:#b3202a;background:#f4efe3;color:#1b1a17}
+.page.w14.p-seven .runhead{font-size:11px;border-bottom:2px solid #1b1a17;margin-bottom:14px}
+.page.w14.p-seven .folio{font-size:11px}
+.page.w14.p-seven .flow{gap:11px}
+.page.w14.p-seven .flow>.spacer{margin-top:-11px}
+.page.w14.p-seven .who{display:block;font:800 11px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b3202a;margin-top:2px}
+.page.w14.p-seven .ncert{position:relative;margin:5px;padding:10px 22px 9px;text-align:center;background:#fbf3da;border:4px double #8a6a22;outline:1px solid #8a6a22;outline-offset:4px;border-radius:2px}
+.page.w14.p-seven .c-top{margin:0;font:900 12px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#8a6a22}
+.page.w14.p-seven .c-sm{margin:5px 0 0;font:italic 16px/1.3 Georgia,serif}
+.page.w14.p-seven .c-sm s{font-weight:900;font-style:normal;text-decoration-color:#b3202a;text-decoration-thickness:2px}
+.page.w14.p-seven h1.c-name{margin:2px 0 0;font:900 66px/1.02 Didot,"Bodoni 72",Georgia,serif;letter-spacing:-.01em;white-space:nowrap;color:#1b1a17}
+.page.w14.p-seven .c-min{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:18px;text-align:left;margin-top:6px;border-top:1px solid #c9b37a;padding-top:8px;padding-right:70px}
+.page.w14.p-seven .c-min h4{margin:0 0 2px;font:900 11px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8a6a22}
+.page.w14.p-seven .c-min p{margin:0 0 3px;font:italic 14px/1.26 Georgia,serif}
+.page.w14.p-seven .c-min p b{display:block;font:800 11px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-seven .c-min p.big{font-weight:700;font-size:17px;line-height:1.15}
+.page.w14.p-seven .seal{position:absolute;right:16px;bottom:62px;width:62px;height:62px;border-radius:50%;background:#b3202a;color:#fbf3da;font:900 12px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.06em;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(12deg);box-shadow:0 0 0 3px #fbf3da,0 0 0 5px #b3202a}
+.page.w14.p-seven .sig{position:absolute;right:12px;bottom:10px;width:76px;text-align:center}
+.page.w14.p-seven .sig i{display:block;font:700 22px/1 "Bradley Hand","Marker Felt",cursive;font-style:normal;border-bottom:1px solid #1b1a17;padding-bottom:1px}
+.page.w14.p-seven .sig span{display:block;font:800 11px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#8a6a22}
+.page.w14.p-seven .mrow{display:grid;grid-template-columns:500px 1fr;gap:18px;align-items:center}
+.page.w14.p-seven .bound{margin:0}
+.page.w14.p-seven .bound img{display:block;filter:brightness(1.22) contrast(1.04)}
+.page.w14.p-seven .side{text-align:center}
+.page.w14.p-seven .side .xmas{margin:0;font:900 25px/1.05 Georgia,serif}
+.page.w14.p-seven .side svg{display:block;width:84px;height:84px;margin:8px auto 4px}
+.page.w14.p-seven .side .lodge{margin:0;font:italic 700 16px/1.2 Georgia,serif}
+.page.w14.p-seven .seven{display:grid;grid-template-columns:140px 1fr;gap:20px;align-items:center;border-top:2px solid #1b1a17;padding-top:9px}
+.page.w14.p-seven .badge{width:140px;height:140px;border-radius:50%;background:#1b1a17;color:#f2c230;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.page.w14.p-seven .badge b{font:900 84px/.9 Impact,"Helvetica Neue",sans-serif}
+.page.w14.p-seven .badge span{font:800 13px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#f4efe3}
+.page.w14.p-seven .sv .rl7{margin:0 0 8px;font:17px/1.3 Georgia,serif}
+.page.w14.p-seven .sv .rl7 b{color:#b3202a}
+.page.w14.p-seven .sv .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.page.w14.p-seven .sv small{display:block;font:900 11px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6a6257}
+.page.w14.p-seven .sv .q{margin:2px 0 0;font:italic 15px/1.25 Georgia,serif}
+.page.w14.p-seven .sv .now{margin:2px 0 0;font:900 25px/1.06 Georgia,serif;color:#b3202a}
+.page.w14.p-seven .sv .idiots{margin:9px 0 0;font:900 19px/1.15 Georgia,serif}
+.page.w14.p-seven .sv .idiots .who{display:inline;margin-left:4px}
+/* Week 14: .p-seven round 3 (.c-two = the certificate body: .c-bet the bet with the signature and seal under it, .c-name2 the naming exchange set large; the +7 strip cut to badge, rule and two quotes) */
+.page.w14.p-seven .c-two{display:grid;grid-template-columns:210px 1fr;gap:26px;text-align:left;margin-top:6px;border-top:1px solid #c9b37a;padding-top:8px}
+.page.w14.p-seven .c-two h4{margin:0 0 3px;font:900 11px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8a6a22}
+.page.w14.p-seven .c-bet p{margin:0 0 4px;font:italic 14px/1.28 Georgia,serif}
+.page.w14.p-seven .c-bet p b,.page.w14.p-seven .c-name2 p b{display:block;font:800 11px/1.3 "Helvetica Neue",Helvetica,Arial,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-seven .c-sign{display:flex;align-items:center;gap:22px;margin-top:10px}
+.page.w14.p-seven .c-sign .sig{position:static;width:96px;text-align:center}
+.page.w14.p-seven .c-sign .seal{position:static;flex:none;width:58px;height:58px}
+.page.w14.p-seven .c-name2 p{margin:0 0 3px;display:grid;grid-template-columns:66px 1fr;gap:8px;align-items:baseline;font:italic 16px/1.25 Georgia,serif}
+.page.w14.p-seven .c-name2 p.big{font:italic 900 25px/1.14 Georgia,serif}
+.page.w14.p-seven .seven{grid-template-columns:104px 1fr;gap:18px;padding-top:10px}
+.page.w14.p-seven .badge{width:104px;height:104px}
+.page.w14.p-seven .badge b{font-size:58px}
+.page.w14.p-seven .badge span{font-size:11px}
+.page.w14.p-seven .sv .rl7{margin:0 0 4px}
+.page.w14.p-seven .sv .now{font-size:29px;margin:0}
+.page.w14.p-seven .sv .now .who,.page.w14.p-seven .side .who{display:inline-block}
+.page.w14.p-seven .sv .idiots{margin-top:6px}
+.page.w14.p-seven .c-name2 p.mid{font:italic 900 21px/1.18 Georgia,serif}
+.page.w14.p-seven .c-name2 p.big{font-size:27px}
+.page.w14.p-seven .c-name2 p.big{font-size:24px}
+.page.w14.p-seven .c-name2 p.mid{font-size:20px}
+.page.w14.p-seven .c-name2 p.mid{font-size:18.5px;white-space:nowrap}
+
+.page.w14.p-seven .kf{letter-spacing:-.13em}
+.page.w14.p-seven .mrow{grid-template-columns:540px 1fr;gap:14px}
+.page.w14.p-seven .side .xmas{font-size:28px}
+.page.w14.p-seven .side .lodge{margin-top:26px;font-size:17px}
+.page.w14.p-seven .seven{padding-top:14px;margin-top:4px}
+
+.page.w14.p-seven .bound img{filter:brightness(1.55) contrast(1.02)}
+.page.w14.p-seven .sv .now{font-size:34px}
+.page.w14.p-seven .sv .idiots{font-size:22px}
+/* Week 14: .p-england (the Bush answers the podcast from England: .cellar = a wine bottle whose marked levels are his moods (svg.bottle) beside .pours, one .pour row per level (.cue = what the show said, q = what he said back, .back = a reply; .war = the big red one), .empty = the dark podcast .player card with a progress bar plus the .lastcall slip of goodnight texts, .desk = a hotel front-desk message slip) */
+.page.w14.p-england{background:#f4efe3;color:#1b1a17}
+.page.w14.p-england .folio{background:#f4efe3}
+.page.w14.p-england .runhead{border-bottom:2px solid #1b1a17;margin-bottom:12px}
+.page.w14.p-england .runhead .sec{color:#b3202a}
+.page.w14.p-england .flow{gap:9px}
+.page.w14.p-england .flow>.spacer{margin-top:-9px}
+.page.w14.p-england q{quotes:none}
+.page.w14.p-england .kicker{font-size:11px;letter-spacing:.16em;color:#b3202a;margin:0 0 4px}
+.page.w14.p-england h1.hed{font-size:50px;line-height:1;margin:0 0 4px;white-space:nowrap}
+.page.w14.p-england .dek{font-size:15px;line-height:1.3;color:#1b1a17;margin:0;max-width:none}
+.page.w14.p-england .cellar{display:grid;grid-template-columns:150px 1fr;column-gap:14px;height:574px;flex:0 0 auto}
+.page.w14.p-england .bottle{display:block}
+.page.w14.p-england .pours{display:flex;flex-direction:column}
+.page.w14.p-england .pour{box-sizing:border-box;border-top:2px dashed #1b1a17;padding:4px 0 5px 2px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.page.w14.p-england .pour.p0{border-top:0;justify-content:flex-end;padding-bottom:8px}
+.page.w14.p-england .cue{font:700 15px/1.22 Arial,Helvetica,sans-serif;color:#3f392f;letter-spacing:.01em}
+.page.w14.p-england .pour.p0 .cue{font:900 12px/1 Arial,Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b3202a;margin-bottom:5px}
+.page.w14.p-england .pour q{font:italic 700 16.5px/1.2 Georgia,serif}
+.page.w14.p-england .pour.p0 q{font:italic 900 24px/1.1 Georgia,serif}
+.page.w14.p-england .back{font:italic 13px/1.25 Georgia,serif;margin-top:2px;padding-left:16px;white-space:nowrap}
+.page.w14.p-england .back b{font:900 11px/1 Arial,Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#b3202a;margin-right:4px}
+.page.w14.p-england .pour.war q{font:italic 900 24px/1.1 Georgia,serif;color:#b3202a}
+.page.w14.p-england .pour.war .back{font-size:16px;font-weight:700}
+.page.w14.p-england .empty{display:grid;grid-template-columns:minmax(0,1fr) 250px;column-gap:14px;align-items:stretch;flex:0 0 auto}
+.page.w14.p-england .player{background:#1b1a17;color:#f4efe3;padding:10px 14px 11px;border-radius:10px;display:flex;flex-direction:column;justify-content:space-between}
+.page.w14.p-england .pl-top{display:flex;align-items:baseline;gap:10px;font:700 12px/1 Arial,Helvetica,sans-serif}
+.page.w14.p-england .pl-top b{font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#f2c230}
+.page.w14.p-england .pl-top i{margin-left:auto;font-style:normal;font-weight:900;font-size:13px}
+.page.w14.p-england .player q{display:block;font:italic 900 25px/1.06 Georgia,serif;margin:6px 0 7px}
+.page.w14.p-england .pl-bar{display:flex;height:22px;border-radius:11px;overflow:hidden;background:#4a4640}
+.page.w14.p-england .pl-bar .done{width:41%;background:#b3202a}
+.page.w14.p-england .pl-bar .rest{flex:1;text-align:center;font:900 11px/22px Arial,Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f2c230}
+.page.w14.p-england .lastcall{background:#fffdf6;border:2px solid #1b1a17;padding:8px 12px 9px;transform:rotate(1.2deg);box-shadow:3px 4px 0 rgba(27,26,23,.25)}
+.page.w14.p-england .lc-h{display:block;font:900 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b3202a;border-bottom:2px solid #1b1a17;padding-bottom:5px;margin-bottom:3px}
+.page.w14.p-england .lastcall q{display:block;font:italic 700 15.5px/1.15 Georgia,serif;padding:5px 0;border-bottom:1px dotted #8a8170}
+.page.w14.p-england .lastcall q:last-child{border-bottom:0}
+.page.w14.p-england .desk{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:12px;background:#f2c230;border:2px solid #1b1a17;padding:6px 12px;flex:0 0 auto}
+.page.w14.p-england .desk b{font:900 11px/1.15 Arial,Helvetica,sans-serif;letter-spacing:.12em;text-transform:uppercase;width:96px}
+.page.w14.p-england .desk q{font:italic 700 15px/1.2 Georgia,serif}
+.page.w14.p-england .desk i{font:900 12px/1 Arial,Helvetica,sans-serif;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-england .lcol{display:flex;flex-direction:column;gap:8px}
+.page.w14.p-england .lcol .player{flex:1 1 auto}
+.page.w14.p-england .lcol .desk{grid-template-columns:1fr auto;row-gap:2px;padding:5px 12px 6px}
+.page.w14.p-england .lcol .desk b{width:auto;grid-column:1}
+.page.w14.p-england .lcol .desk i{grid-column:2;grid-row:1}
+.page.w14.p-england .lcol .desk q{grid-column:1 / -1;font-size:14px;line-height:1.18}
+.page.w14.p-england .lastcall{align-self:start;margin-right:8px;transform:rotate(.8deg)}
+/* Week 14: .p-airwaves round 3 (the phone owns the page: .stage = .fone (a big drawn phone; .scr screen with three .pn panels: n2 the contact .crd sent to Otter, n1 the greyed fake text .bb with the .fk stamp, n3 the red chaos .bt) beside .notes (three numbered .nt notes and the small .nap moon); .wish = the commissioner's own separate band (.w-l label and setup, .w-r his big line and its reply); .strip = one row of graded picks) */
+.page.w14.p-airwaves{background:#f4efe3;color:#1b1a17}
+.page.w14.p-airwaves .folio{background:#f4efe3}
+.page.w14.p-airwaves .runhead{border-bottom:2px solid #1b1a17;margin-bottom:12px}
+.page.w14.p-airwaves .runhead .sec{color:#b3202a}
+.page.w14.p-airwaves .flow{gap:10px}
+.page.w14.p-airwaves .flow>.spacer{margin-top:-10px}
+.page.w14.p-airwaves q{quotes:none}
+.page.w14.p-airwaves .kicker{font-size:11px;letter-spacing:.16em;color:#b3202a;margin:0 0 4px}
+.page.w14.p-airwaves h1.hed{font-size:50px;line-height:1;margin:0 0 4px;white-space:nowrap}
+.page.w14.p-airwaves .dek{font-size:15px;font-weight:400;line-height:1.3;color:#1b1a17;margin:0;max-width:none}
+.page.w14.p-airwaves .stage{display:grid;grid-template-columns:420px minmax(0,1fr);column-gap:22px;align-items:stretch;flex:0 0 auto}
+.page.w14.p-airwaves .fone{position:relative;background:#2b2926;border-radius:40px;padding:30px 13px 26px;box-shadow:5px 6px 0 rgba(27,26,23,.18);margin:0 6px 6px 0}
+.page.w14.p-airwaves .fone::before{content:"";position:absolute;left:50%;top:11px;width:74px;height:9px;margin-left:-37px;border-radius:5px;background:#5a564f}
+.page.w14.p-airwaves .fone::after{content:"";position:absolute;left:50%;bottom:10px;width:120px;height:6px;margin-left:-60px;border-radius:3px;background:#5a564f}
+.page.w14.p-airwaves .scr{background:#fffdf6;border-radius:24px;overflow:hidden}
+.page.w14.p-airwaves .pn{position:relative;padding:9px 16px 10px;border-bottom:3px solid #2b2926}
+.page.w14.p-airwaves .pn small{display:block;font:900 11px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6a6257;margin-bottom:7px}
+.page.w14.p-airwaves .pn p{margin:0;font:italic 700 17px/1.18 Georgia,serif}
+.page.w14.p-airwaves .pn p.sm{font-size:15px;margin-top:4px}
+.page.w14.p-airwaves .pn p b,.page.w14.p-airwaves .rp b,.page.w14.p-airwaves .w-r p b,.page.w14.p-airwaves .who{font:900 11px/1 Arial,Helvetica,sans-serif;font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#b3202a;margin-right:2px}
+.page.w14.p-airwaves .n2{background:#eef3ea}
+.page.w14.p-airwaves .crd{display:flex;align-items:center;gap:13px;margin-bottom:9px}
+.page.w14.p-airwaves .crd svg{flex:none}
+.page.w14.p-airwaves .crd b{display:block;font:900 22px/1 Arial,Helvetica,sans-serif}
+.page.w14.p-airwaves .crd span{display:block;font:700 11px/1.3 Arial,Helvetica,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6a6257;margin-top:3px}
+.page.w14.p-airwaves .crd em{display:block;font:700 17px/1.1 Arial,Helvetica,sans-serif;font-style:normal;color:#1f5fa8;text-decoration:underline}
+.page.w14.p-airwaves .n2 .big{display:block;font:italic 900 31px/1.05 Georgia,serif;letter-spacing:-.01em;margin-bottom:5px}
+.page.w14.p-airwaves .who{display:block}
+.page.w14.p-airwaves .bb{width:200px;background:#e3e1da;border-radius:16px 16px 16px 4px;padding:9px 13px;margin-bottom:7px}
+.page.w14.p-airwaves .bb i{display:block;height:8px;border-radius:4px;background:#b9b5aa;margin-bottom:6px}
+.page.w14.p-airwaves .bb i.s{width:58%;margin-bottom:0}
+.page.w14.p-airwaves .fk{position:absolute;right:26px;top:30px;border:4px solid #b3202a;color:#b3202a;font:900 26px/1 Arial,Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;transform:rotate(-8deg)}
+.page.w14.p-airwaves .n3{border-bottom:0;display:grid;grid-template-columns:66px 1fr;column-gap:13px;align-items:center}
+.page.w14.p-airwaves .bt{width:66px;height:66px;border-radius:50%;background:#b3202a;border:4px solid #1b1a17;box-sizing:border-box;box-shadow:0 5px 0 #6d0f17;display:flex;align-items:center;justify-content:center}
+.page.w14.p-airwaves .bt span{font:900 12px/1 Arial,Helvetica,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.page.w14.p-airwaves .notes{display:flex;flex-direction:column;gap:20px;padding-top:26px}
+.page.w14.p-airwaves .nt{margin:0;font:17px/1.3 Georgia,serif;display:grid;grid-template-columns:30px 1fr;column-gap:10px}
+.page.w14.p-airwaves .nt b{width:30px;height:30px;border-radius:50%;background:#1b1a17;color:#f2c230;font:900 16px/30px Arial,Helvetica,sans-serif;text-align:center}
+.page.w14.p-airwaves .doze{margin-top:auto;border-top:1px dotted #1b1a17;padding-top:10px}
+.page.w14.p-airwaves .doze svg{float:right;margin:0 0 2px 8px}
+.page.w14.p-airwaves .doze .st{margin:0 0 4px;font:700 13px/1.25 Arial,Helvetica,sans-serif;color:#6a6257}
+.page.w14.p-airwaves .doze>q{display:block;font:italic 14px/1.25 Georgia,serif}
+.page.w14.p-airwaves .rp{margin:5px 0 0;font:italic 700 15px/1.25 Georgia,serif}
+.page.w14.p-airwaves .wish{display:grid;grid-template-columns:236px minmax(0,1fr);column-gap:18px;align-items:center;background:#f6dcd9;border-left:12px solid #b3202a;padding:8px 14px 9px 14px;flex:0 0 auto}
+.page.w14.p-airwaves .w-l b{display:block;font:900 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-airwaves .w-l span{display:block;font:900 19px/1.05 Georgia,serif;margin:4px 0 5px}
+.page.w14.p-airwaves .w-l p{margin:0;font:13px/1.3 Arial,Helvetica,sans-serif}
+.page.w14.p-airwaves .w-r small{display:block;font:900 11px/1 Arial,Helvetica,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#b3202a;margin-bottom:3px}
+.page.w14.p-airwaves .w1{display:block;font:italic 900 32px/1.02 Georgia,serif;letter-spacing:-.01em;margin-bottom:7px}
+.page.w14.p-airwaves .w-r p{margin:0;font:italic 700 17px/1.25 Georgia,serif}
+.page.w14.p-airwaves .strip{display:grid;grid-template-columns:42px 1.15fr 1.1fr 1fr 1fr;column-gap:10px;align-items:start;border-top:2px solid #1b1a17;padding-top:7px;flex:0 0 auto}
+.page.w14.p-airwaves .s-h{font:900 11px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-airwaves .strip .pk{display:grid;grid-template-columns:22px 1fr;column-gap:7px;align-items:start;padding:0;border:0}
+.page.w14.p-airwaves .strip .pk i{font:900 16px/22px Arial,Helvetica,sans-serif;font-style:normal;text-align:center;color:#fff;background:#2f7a3d;height:22px;border-radius:50%}
+.page.w14.p-airwaves .strip .pk.no i{background:#b3202a}
+.page.w14.p-airwaves .strip .pk span{display:block;font:700 13px/1.2 Arial,Helvetica,sans-serif}
+.page.w14.p-airwaves .strip .pk em{display:block;font:italic 13px/1.25 Georgia,serif;font-weight:400}
+.page.w14.p-airwaves .doze{display:block}
+.page.w14.p-airwaves .nt{font-size:20px;line-height:1.25}
+.page.w14.p-airwaves .strip{padding-top:6px}
+.page.w14.p-airwaves .strip .pk span{font-size:12.5px;line-height:1.14}
+.page.w14.p-airwaves .strip .pk em{font-size:12.5px;line-height:1.15}
+.page.w14.p-airwaves .fone{padding-top:26px}
+
+.page.w14.p-airwaves .call{display:grid;grid-template-columns:112px 1fr;column-gap:22px;align-items:center;background:#1b1a17;color:#fffdf6;border-radius:30px;padding:22px 28px 20px}
+.page.w14.p-airwaves .call small{display:block;font:900 12px/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#f2c230}
+.page.w14.p-airwaves .call div b{display:block;font:900 58px/1 Arial,sans-serif;letter-spacing:-.03em;margin:3px 0}
+.page.w14.p-airwaves .call em{display:block;font:700 20px/1.1 Arial,sans-serif;font-style:normal;color:#8fd6a0}
+.page.w14.p-airwaves .call>q{grid-column:1 / 3;font:italic 900 39px/1.05 Georgia,serif;margin-top:16px}
+.page.w14.p-airwaves .call .who{grid-column:1 / 3;color:#f2c230;margin-top:8px}
+.page.w14.p-airwaves .wish2{background:#f6dcd9;border-left:12px solid #b3202a;padding:16px 20px 16px;margin-top:14px}
+.page.w14.p-airwaves .wish2 h2{margin:0;font:900 25px/1 Georgia,serif}
+.page.w14.p-airwaves .wish2 p{margin:5px 0 9px;font:16px/1.3 Georgia,serif}
+.page.w14.p-airwaves .wish2 .w1{font-size:52px;line-height:1;color:#b3202a;margin-bottom:12px}
+.page.w14.p-airwaves .w2{display:flex;gap:44px}
+.page.w14.p-airwaves .w2 b,.page.w14.p-airwaves .duo p b{display:block;font:900 11px/1.2 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6a6257}
+.page.w14.p-airwaves .w2 q{font:italic 900 25px/1.1 Georgia,serif}
+.page.w14.p-airwaves .duo{display:grid;grid-template-columns:1fr 1.25fr;column-gap:24px;margin:14px 0 12px}
+.page.w14.p-airwaves .duo h3{margin:0 0 7px;font:900 19px/1.1 Georgia,serif;border-top:3px solid #1b1a17;padding-top:8px}
+.page.w14.p-airwaves .duo p{margin:0 0 6px}
+.page.w14.p-airwaves .duo q{font:italic 700 17px/1.2 Georgia,serif}
+
+.page.w14.p-airwaves .call{padding:16px 28px 15px}
+.page.w14.p-airwaves .call>q{font-size:36px;margin-top:12px}
+.page.w14.p-airwaves .wish2{padding:13px 20px 13px;margin-top:12px}
+.page.w14.p-airwaves .wish2 .w1{font-size:49px}
+.page.w14.p-airwaves .duo{margin:12px 0 10px}
+
+.page.w14.p-airwaves h1.hed{font-size:45px}
+.page.w14.p-airwaves .cake img{display:block}
+.page.w14.p-airwaves .wsay{text-align:center}
+.page.w14.p-airwaves .wsay .w1{font-size:37px;line-height:1;color:#b3202a;margin:2px 0 10px;white-space:nowrap}
+.page.w14.p-airwaves .wsay .w2{justify-content:center;gap:60px}
+.page.w14.p-airwaves .duo{margin:4px 0 4px}
+.page.w14.p-airwaves h1.hed{font-size:42px}
+.page.w14.p-airwaves .wsay .w1{font-size:35px;letter-spacing:-.02em}
+.page.w14.p-airwaves .duo{margin:10px 0 8px}
+
+.page.w14.p-airwaves .wsay .w2{gap:40px}
+.page.w14.p-airwaves .wsay{margin:6px 0}
+.page.w14.p-airwaves .duo h3{font-size:21px}
+.page.w14.p-airwaves .duo q{font-size:19px}
+.page.w14.p-airwaves .wsay .w2{gap:0;justify-content:space-between;padding:0 6px}
+.page.w14.p-airwaves .wsay .w2 q{font-size:24px;white-space:nowrap}
+.page.w14.p-airwaves .duo h3{font-size:18px}
+.page.w14.p-airwaves .duo q{font-size:18px}
+.page.w14.p-airwaves .wsay .w2 q{font-size:20.5px}
+
+.page.w14.p-airwaves .wsay .w2{justify-content:center;gap:56px}
+.page.w14.p-airwaves .wsay .w2 q{font-size:27px}
+
+.page.w14.p-airwaves .aw-head .dek{max-width:470px}
+.page.w14.p-airwaves .bday{display:grid;grid-template-columns:456px 1fr;column-gap:22px}
+.page.w14.p-airwaves .bday img{display:block}
+.page.w14.p-airwaves .bday .w1{display:block;font:italic 900 43px/1.06 Georgia,serif;color:#b3202a;margin-top:18px;text-align:left}
+.page.w14.p-airwaves .cm{position:relative;justify-self:end}
+.page.w14.p-airwaves .cm img{border:5px solid #fffdf6;box-shadow:0 0 0 1px #1b1a17;box-sizing:border-box}
+.page.w14.p-airwaves .hat{position:absolute;left:72px;top:-74px;transform:rotate(9deg)}
+.page.w14.p-airwaves .bday .w1{white-space:normal;margin-top:16px}
+.page.w14.p-airwaves .bday{margin-top:26px}
+.page.w14.p-airwaves .cm img{box-shadow:none;border:5px solid #1b1a17}
+.page.w14.p-airwaves .aw-head .dek{max-width:560px;font-size:20px;line-height:1.25}
+.page.w14.p-airwaves .bday{margin-top:12px}
+.page.w14.p-airwaves .wb{display:block;font:800 12px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5b5346;margin-top:16px}
+.page.w14.p-airwaves .bday .w1{margin-top:6px}
+.page.w14.p-airwaves .hat{top:-58px;left:62px;transform:rotate(6deg)}
+.page.w14.p-airwaves .hat{top:-50px}
+.page.w14.p-airwaves .cap{display:block;background:#1b1a17;color:#f2c230;font:900 14px/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:8px 0;width:216px}
+.page.w14.p-airwaves .wsay .w2{justify-content:flex-start;gap:44px;padding:0;text-align:left}
+.page.w14.p-airwaves .wsay .w2 q{font-size:30px}
+.page.w14.p-airwaves .duo h3{font-size:20px}
+.page.w14.p-airwaves .duo q{font-size:20px}
+.page.w14.p-airwaves .duo h3{font-size:18px}
+.page.w14.p-airwaves .duo q{font-size:19px}
+.page.w14.p-airwaves .wsay{margin:0}
+
+.page.w14.p-airwaves .why{display:grid;grid-template-columns:1fr 1fr .9fr;gap:14px;width:556px;margin-top:9px}
+.page.w14.p-airwaves .why span{font:15px/1.2 Georgia,serif;border-left:4px solid #b3202a;padding-left:9px}
+.page.w14.p-airwaves .why b{display:block;font:900 38px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.03em;color:#b3202a;margin-bottom:3px}
+.page.w14.p-airwaves .nap{border-top:3px solid #1b1a17;padding-top:10px;display:grid;grid-template-columns:1.15fr 1fr;column-gap:22px}
+.page.w14.p-airwaves .nap h3{grid-column:1/3;font:900 25px/1 Georgia,serif;margin:0 0 9px}
+.page.w14.p-airwaves .nap p{margin:0}
+.page.w14.p-airwaves .nap b{display:block;font:800 11px/1.3 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#5b5346}
+.page.w14.p-airwaves .nap q{font:italic 700 22px/1.15 Georgia,serif}
+
+.page.w14.p-airwaves .aw-head .dek{max-width:545px;font-size:20px;line-height:1.25}
+.page.w14.p-airwaves .bday .w1{font-size:44px}
+.page.w14.p-airwaves .nap q{font-size:23px}
+.page.w14.p-airwaves .nap{padding-top:13px}
+
+.page.w14.p-airwaves .face{display:grid;grid-template-columns:292px 1fr;column-gap:24px;margin-top:22px}
+.page.w14.p-airwaves .face img{display:block}
+.page.w14.p-airwaves .face .cm{justify-self:start}
+.page.w14.p-airwaves .aw-head .dek{max-width:none;padding-left:0}
+.page.w14.p-airwaves .hat{width:150px;height:162px;left:88px;top:-66px;transform:rotate(6deg)}
+.page.w14.p-airwaves .say{display:flex;flex-direction:column}
+.page.w14.p-airwaves .say .wb{margin-top:0}
+.page.w14.p-airwaves .say .w1{display:block;white-space:normal;font:italic 900 53px/1.02 Georgia,serif;color:#b3202a;margin-top:8px;text-align:left}
+.page.w14.p-airwaves .say img{margin-top:auto}
+.page.w14.p-airwaves .face{grid-template-columns:260px 1fr;margin-top:30px}
+.page.w14.p-airwaves .hat{width:112px;height:121px;left:98px;top:-42px}
+.page.w14.p-airwaves .say .w1{font-size:49px}
+.page.w14.p-airwaves .say img{align-self:center}
+.page.w14.p-airwaves .hat{top:-34px}
+.page.w14.p-airwaves .face{margin-top:26px}
+.page.w14.p-airwaves .say img{mix-blend-mode:multiply}
+/* Week 14: .p-dong (the three-league pitch as an investor deck: .deck = the navy sizing-chart slide with tape-measure bars and two sticky notes, .fit = a garment-tag fit guide, .focus = customer research with one photo, .risk = board questions) */
+.page.w14.p-dong{background:#f4efe3;color:#1b1a17}
+.page.w14.p-dong .folio{background:#f4efe3}
+.page.w14.p-dong .flow{gap:8px}
+.page.w14.p-dong .flow>.spacer{margin-top:-8px}
+.page.w14.p-dong q{quotes:none}
+.page.w14.p-dong small{display:block;font:800 11px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.page.w14.p-dong .kicker{font-size:11px;letter-spacing:.16em;color:#b3202a;margin:0 0 4px}
+.page.w14.p-dong h1.hed{font-size:40px;line-height:1;margin:0 0 4px;white-space:nowrap}
+.page.w14.p-dong .dek{font-size:15px;line-height:1.3;color:#1b1a17;margin:0;max-width:none}
+.page.w14.p-dong .deck{box-shadow:none;background:#14233f;color:#fff;padding:12px 18px 10px;border-radius:4px;font-family:Arial,Helvetica,sans-serif}
+.page.w14.p-dong .dk-h{display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #f2c230;padding-bottom:6px}
+.page.w14.p-dong .dk-h b{font:900 28px/1 Arial,Helvetica,sans-serif;letter-spacing:-.01em}
+.page.w14.p-dong .dk-h span{font:800 14px/1 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f2c230}
+.page.w14.p-dong .dk-t{width:100%;border-collapse:collapse;margin-top:2px}
+.page.w14.p-dong .dk-t th{font:800 11px/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#9fb1d1;padding:6px 0 2px;text-align:center}
+.page.w14.p-dong .dk-t td{font:900 20px/1 Arial,sans-serif;text-align:center;padding:6px 0 4px;width:100px;border-top:0}
+.page.w14.p-dong .dk-t .l{text-align:left;width:auto}
+.page.w14.p-dong .dk-t td.l b{font:900 22px/1 Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.page.w14.p-dong .dk-t th.j{color:#ff9d9d;width:128px}
+.page.w14.p-dong .dk-t td.j{width:128px;font:900 27px/1 'Marker Felt','Bradley Hand',Georgia,cursive;color:#ff9d9d}
+.page.w14.p-dong .dk-t tr.bar td{padding:0 0 7px;text-align:left;border-bottom:1px solid #33466b;width:auto}
+.page.w14.p-dong .dk-t tr.bar i{display:inline-block;vertical-align:middle;height:34px;border-radius:0 17px 17px 0;background:repeating-linear-gradient(90deg,#f2c230 0 12px,#14233f 12px 13px)}
+.page.w14.p-dong .dk-t tr.bar.md i{background:repeating-linear-gradient(90deg,#f4efe3 0 12px,#14233f 12px 13px)}
+.page.w14.p-dong .dk-t tr.bar.xs i{background:#ff7a7a}
+.page.w14.p-dong .dk-t tr.bar em{font:italic 15px/34px Georgia,serif;color:#ff9d9d;margin-left:10px;vertical-align:middle}
+.page.w14.p-dong .dk-t u{text-decoration:none;display:inline-block;background:#f2c230;color:#14233f;font-size:14px;padding:3px 5px;border-radius:3px;white-space:nowrap}
+.page.w14.p-dong .dk-f{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:8px}
+.page.w14.p-dong .dk-f span{font:13px/1.25 Arial,sans-serif;color:#dbe3f2}
+.page.w14.p-dong .dk-f b{display:block;font:900 17px/1.1 Arial,sans-serif;color:#f2c230;text-transform:uppercase}
+.page.w14.p-dong .dk-name{margin:8px 0 0;padding-top:7px;border-top:1px solid #33466b;display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;font:italic 13px/1.3 Georgia,serif;color:#fff}
+.page.w14.p-dong .dk-name small{color:#f2c230}
+.page.w14.p-dong .dk-name b{font:800 12px/1 Arial,sans-serif;font-style:normal;color:#9fb1d1}
+.page.w14.p-dong .fit{border:2px solid #1b1a17;background:#fffdf6;margin-top:0}
+.page.w14.p-dong .ft-h{background:#1b1a17;color:#f2c230;font:900 14px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;display:flex;justify-content:space-between}
+.page.w14.p-dong .ft-h span{font-weight:700;font-size:11px;color:#f4efe3;line-height:14px}
+.page.w14.p-dong .ft-b{padding:7px 12px 8px}
+.page.w14.p-dong .ft-b p{margin:0}
+.page.w14.p-dong .ft-b small{display:inline;margin-left:10px;white-space:nowrap}
+.page.w14.p-dong .ft-b p+p{margin-top:4px}
+.page.w14.p-dong .ft-b small{color:#b3202a}
+.page.w14.p-dong .ft-b .a q{font:italic 900 31px/1.04 Georgia,serif}
+.page.w14.p-dong .ft-b .b{text-align:right}
+.page.w14.p-dong .ft-b .b q{font:italic 900 28px/1.1 Georgia,serif;color:#b3202a}
+.page.w14.p-dong .ft-b .c{padding-left:0}
+.page.w14.p-dong .ft-b .c q{white-space:nowrap;font:italic 900 19px/1.15 Georgia,serif}
+.page.w14.p-dong .dg-bot{display:grid;grid-template-columns:152px 1.15fr 1fr;gap:16px;align-items:start}
+.page.w14.p-dong figure{margin:0}
+.page.w14.p-dong figure img{display:block}
+.page.w14.p-dong .fo-h,.page.w14.p-dong .rk-h{font:900 13px/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;border-bottom:3px solid #1b1a17;padding-bottom:4px;margin-bottom:7px}
+.page.w14.p-dong .focus p{margin:0 0 7px;font:italic 14px/1.2 Georgia,serif}
+.page.w14.p-dong .focus p.cap{font:italic 900 20px/1.12 Georgia,serif}
+.page.w14.p-dong .focus small{color:#b3202a;margin-top:3px;font-style:normal}
+.page.w14.p-dong .risk p{margin:0 0 8px}
+.page.w14.p-dong .risk small{color:#6a6257;margin-bottom:1px}
+.page.w14.p-dong .rk-q q{font:italic 15px/1.22 Georgia,serif}
+.page.w14.p-dong .rk-a{background:#b3202a;color:#fff;padding:8px 10px 9px;transform:none}
+.page.w14.p-dong .risk .rk-a small{color:#f2c230}
+.page.w14.p-dong .rk-a q{font:900 23px/1.08 Georgia,serif}
+
+.page.w14.p-dong .dg-bot{grid-template-columns:1.25fr 1fr;gap:22px}
+.page.w14.p-dong .focus p q{font:italic 900 33px/1.08 Georgia,serif}
+/* Week 14: .p-champeens (the Champeens page: .call = the lead, a chat thread beside a ringing phone screen from the bot; .lastin = a strip of three big figures for the last-place playoff team; .gifstrip = a strip with two GIF stills and a words-used score; .r1row = one-row Round 1 pairings) */
+.page.w14.p-champeens{background:#f4efe3;color:#1b1a17}
+.page.w14.p-champeens .folio{background:#f4efe3}
+.page.w14.p-champeens .flow{gap:12px}
+.page.w14.p-champeens .flow>.spacer{margin-top:-12px}
+.page.w14.p-champeens q{quotes:none}
+.page.w14.p-champeens small{display:block;font:800 11px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+.page.w14.p-champeens .kicker{font-size:11px;letter-spacing:.16em;color:#b3202a;margin:0 0 4px}
+.page.w14.p-champeens h1.hed{font-size:44px;line-height:1;margin:0 0 5px;white-space:nowrap}
+.page.w14.p-champeens .dek{font-size:15px;line-height:1.3;color:#1b1a17;margin:0;max-width:none}
+.page.w14.p-champeens .call{display:grid;grid-template-columns:1fr 292px;gap:20px;align-items:stretch}
+.page.w14.p-champeens .thread{display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.page.w14.p-champeens .m{margin:0;max-width:92%;padding:9px 14px 10px;border-radius:18px;font:16px/1.25 Arial,Helvetica,sans-serif}
+.page.w14.p-champeens .m small{margin-bottom:2px;opacity:.8}
+.page.w14.p-champeens .m.jr{align-self:flex-end;background:#2f6fe0;color:#fff;border-bottom-right-radius:4px}
+.page.w14.p-champeens .m.am{align-self:flex-start;background:#e3dccb;color:#1b1a17;border-bottom-left-radius:4px}
+.page.w14.p-champeens .m.big q{font:900 31px/1.05 Georgia,serif}
+.page.w14.p-champeens .phone{border-radius:30px;background:linear-gradient(170deg,#3a1c5c,#7a1f3d 55%,#b3202a);color:#fff;padding:18px 18px 16px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.page.w14.p-champeens .ph-in{font:700 12px/1 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f2c230}
+.page.w14.p-champeens .ph-av{width:58px;height:58px;border-radius:50%;background:#f4efe3;color:#7a1f3d;font:900 22px/58px Arial,sans-serif;margin:10px 0 6px}
+.page.w14.p-champeens .ph-id{font:900 22px/1 Arial,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.page.w14.p-champeens .ph-s{display:block;font:italic 14px/1.25 Georgia,serif;margin:12px 0 10px;color:#f4e6e6}
+.page.w14.p-champeens .ph-q{display:block;font:900 35px/1.03 Georgia,serif;color:#fff}
+.page.w14.p-champeens .ph-btn{display:flex;gap:60px;margin-top:auto;padding-top:14px}
+.page.w14.p-champeens .ph-btn i{font:800 11px/1 Arial,sans-serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#fff;padding-top:48px;position:relative;width:60px}
+.page.w14.p-champeens .ph-btn i:before{content:"";position:absolute;left:8px;top:0;width:44px;height:44px;border-radius:50%;background:#e23b3b;border:2px solid #fff;box-sizing:border-box}
+.page.w14.p-champeens .ph-btn i.yes:before{background:#2fb35a}
+.page.w14.p-champeens .lastin{display:grid;grid-template-columns:auto auto auto auto;column-gap:26px;align-items:end;justify-content:start;border-top:4px solid #1b1a17;padding-top:8px}
+.page.w14.p-champeens .li-t{font:900 26px/1 Georgia,serif;max-width:150px;align-self:center}
+.page.w14.p-champeens .li-f{font:800 12px/1.2 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6a6257}
+.page.w14.p-champeens .li-f b{display:block;font:900 50px/.95 Georgia,serif;letter-spacing:-.02em;color:#1b1a17;text-transform:none}
+.page.w14.p-champeens .li-f.red b{color:#b3202a}
+.page.w14.p-champeens .lastin p{grid-column:1 / -1;margin:6px 0 0;font:14px/1.3 Georgia,serif}
+.page.w14.p-champeens .gifstrip{display:grid;grid-template-columns:186px 1fr 172px;gap:16px;align-items:center;border-top:4px solid #1b1a17;padding-top:10px}
+.page.w14.p-champeens .gifstrip img{display:block}
+.page.w14.p-champeens .gs-m{text-align:center}
+.page.w14.p-champeens .gs-t{display:block;font:800 12px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-champeens .gs-w{display:flex;justify-content:center;align-items:flex-end;gap:14px;margin:7px 0 6px}
+.page.w14.p-champeens .gs-w span{font:800 12px/1.2 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.page.w14.p-champeens .gs-w b{display:block;font:900 44px/.95 Georgia,serif}
+.page.w14.p-champeens .gs-w em{font:italic 14px/1.2 Georgia,serif;padding-bottom:8px}
+.page.w14.p-champeens .gs-m q{font:italic 900 24px/1.08 Georgia,serif}
+.page.w14.p-champeens .r1row{display:grid;grid-template-columns:auto 1fr 1.25fr 1fr 1.1fr;border-top:4px solid #1b1a17;border-bottom:1px solid #1b1a17}
+.page.w14.p-champeens .r1-h{font:900 13px/1.15 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#b3202a;padding:8px 14px 8px 0}
+.page.w14.p-champeens .r1row span{font:800 14px/1.25 Arial,sans-serif;padding:7px 8px;border-left:1px solid #1b1a17}
+.page.w14.p-champeens .r1row span small{font:800 14px/1.25 Arial,sans-serif;letter-spacing:0;text-transform:none}
+.page.w14.p-champeens .r1row span:nth-child(2) small{font:800 11px/1.6 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-champeens .r1row i{font:900 14px/1 Georgia,serif;font-style:normal;color:#b3202a;margin-right:3px}
+.page.w14.p-champeens .r1row .hot{background:#f2c230}
+.page.w14.p-champeens .lastin .li-f b{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:900;font-size:42px;line-height:1;letter-spacing:-.03em;margin-bottom:3px}
+.page.w14.p-champeens .ph-btn i b{position:absolute;left:8px;top:0;width:44px;height:44px;font:22px/44px Arial,sans-serif;text-align:center;z-index:1;filter:brightness(0) invert(1)}
+.page.w14.p-champeens .ph-btn i.no b{transform:rotate(135deg)}
+.page.w14.p-champeens .lastin2{border-top:4px solid #1b1a17;padding-top:10px}
+.page.w14.p-champeens .l2-t{display:flex;align-items:baseline;gap:14px}
+.page.w14.p-champeens .l2-t b{font:900 34px/1 Georgia,serif}
+.page.w14.p-champeens .l2-t span{font:800 12px/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b3202a}
+.page.w14.p-champeens .l2-f{display:grid;grid-template-columns:1fr 1fr 1fr;margin-top:6px}
+.page.w14.p-champeens .l2-f span{font:800 13px/1.2 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6a6257}
+.page.w14.p-champeens .l2-f b{display:block;font:900 84px/1 Georgia,serif;letter-spacing:-.03em;color:#1b1a17;text-transform:none;margin-bottom:3px}
+.page.w14.p-champeens .l2-f .red b{color:#b3202a}
+.page.w14.p-champeens .l2-bars{margin-top:10px}
+.page.w14.p-champeens .l2-bars p{margin:0 0 5px;display:grid;grid-template-columns:132px 1fr 92px 50px;align-items:center;gap:10px;font:800 14px/1 Arial,sans-serif}
+.page.w14.p-champeens .l2-bars em{font-style:normal}
+.page.w14.p-champeens .l2-bars i{display:block;height:22px;background:#8b8473}
+.page.w14.p-champeens .l2-bars i.in{background:#b3202a}
+.page.w14.p-champeens .l2-bars b{font:700 17px/1 'Courier New',monospace;text-align:right}
+.page.w14.p-champeens .l2-bars u{text-decoration:none;font:900 15px/1 Arial,sans-serif;color:#b3202a}
+.page.w14.p-champeens .l2-bars u.o{color:#6a6257}
+.page.w14.p-champeens .l2-n{margin:6px 0 0;font:15px/1.3 Georgia,serif}
+.page.w14.p-champeens .r1row .hot{background:none}
+.page.w14.p-champeens .l2-f b{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:76px;line-height:1.04;letter-spacing:-.05em}
+
+.page.w14.p-champeens .l2-t b{font-size:50px}
+.page.w14.p-champeens .l2-n{font-size:18px;margin-top:9px}
+
+.page.w14.p-champeens .lastpl{display:grid;grid-template-columns:384px 1fr;gap:18px;align-items:center;border-top:4px solid #1b1a17;padding-top:12px}
+.page.w14.p-champeens .lastpl img{display:block}
+.page.w14.p-champeens .lp-h{display:block;font:900 38px/1 Georgia,serif;letter-spacing:-.02em;white-space:nowrap}
+.page.w14.p-champeens .lp-s{display:block;font:800 13px/1.25 Arial,sans-serif;color:#b3202a;margin:6px 0 8px}
+.page.w14.p-champeens .lp-f{display:flex;gap:22px}
+.page.w14.p-champeens .lp-f span{font:800 11px/1.2 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6a6257}
+.page.w14.p-champeens .lp-f b{display:block;font:900 50px/1 Arial,sans-serif;letter-spacing:-.05em;color:#1b1a17}
+.page.w14.p-champeens .lp-f .red b{color:#b3202a}
+.page.w14.p-champeens .lastpl p{margin:9px 0 0;font:16px/1.25 Georgia,serif}
+
+.page.w14.p-champeens .lpic{position:relative}
+.page.w14.p-champeens .lpic i{position:absolute;bottom:8px;background:#1b1a17;color:#fffdf6;font:900 12px/1 Arial,sans-serif;padding:5px 7px}
+.page.w14.p-champeens .lpic .a{left:112px;background:#f2c230;color:#1b1a17}
+.page.w14.p-champeens .lpic .b{right:8px;bottom:52px}
+.page.w14.p-champeens .r1row+.r1row{margin-top:-10px;border-top-width:1px}
+/* Week 14: .p-scores (page 10 scoreboards): .gotw = Game of the Week band with stacked quarterback bars (.g-row, .g-track, .g-foot), .sups = four superlative cards, .cols = results (.res) + final standings (table.st, tr.in seeds, tr.wc yellow wild card), .desk = trade-deadline poll + quotes */
+.page.w14.p-scores { --paper: #f4efe3; --ink: #1b1a17; --crimson: #b3202a; --tape: #f2c230; --sans: "Helvetica Neue", Helvetica, Arial, sans-serif; background: #f4efe3; color: #1b1a17; }
+.page.w14.p-scores .runhead { margin-bottom: 12px; border-bottom: 2px solid #1b1a17; }
+.page.w14.p-scores .flow { gap: 10px; }
+.page.w14.p-scores .flow > .spacer { margin-top: -10px; }
+.page.w14.p-scores .kicker { font-size: 11px; letter-spacing: .14em; margin: 0 0 4px; }
+.page.w14.p-scores h1.hed { font-size: 38px; line-height: 1; margin: 0 0 3px; white-space: nowrap; }
+.page.w14.p-scores .dek { font-size: 15px; line-height: 1.25; color: #1b1a17; margin: 0; max-width: none; }
+
+.page.w14.p-scores .hero { display: grid; grid-template-columns: minmax(0, 1fr) 186px; column-gap: 10px; align-items: stretch; }
+.page.w14.p-scores .gotw { background: #1b1a17; color: #f4efe3; padding: 9px 14px 12px; font-family: var(--sans); border-left: 10px solid #b3202a; display: flex; flex-direction: column; justify-content: space-between; }
+.page.w14.p-scores .g-top { display: flex; justify-content: space-between; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #f2c230; }
+.page.w14.p-scores .g-nm { font-size: 17px; font-weight: 900; line-height: 1; text-transform: uppercase; margin-top: 7px; }
+.page.w14.p-scores .g-nm small { font-size: 12px; font-weight: 700; letter-spacing: .12em; color: rgba(244,239,227,.7); margin-left: 5px; }
+.page.w14.p-scores .g-nm.lose { color: rgba(244,239,227,.85); }
+.page.w14.p-scores .g-row { display: grid; grid-template-columns: minmax(0, 1fr) 118px; column-gap: 10px; align-items: center; margin-top: 4px; }
+.page.w14.p-scores .g-track { display: flex; height: 50px; }
+.page.w14.p-scores .g-row.lose .g-track { height: 40px; }
+.page.w14.p-scores .g-track i { font-style: normal; display: flex; flex-direction: column; justify-content: center; padding-left: 9px; white-space: nowrap; overflow: hidden; }
+.page.w14.p-scores .g-track i u { text-decoration: none; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; line-height: 1.1; }
+.page.w14.p-scores .g-track i b { font-size: 24px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+.page.w14.p-scores .g-row.lose .g-track i b { font-size: 19px; }
+.page.w14.p-scores .g-track .qb { background: #b3202a; color: #fff; }
+.page.w14.p-scores .g-track .qb.sliver { padding: 0; }
+.page.w14.p-scores .g-track .rest { background: #f4efe3; color: #1b1a17; }
+.page.w14.p-scores .g-row.lose .rest { background: rgba(244,239,227,.7); }
+.page.w14.p-scores .g-sc { font-size: 40px; font-weight: 900; line-height: 1; text-align: right; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.page.w14.p-scores .g-row.lose .g-sc { font-size: 31px; color: rgba(244,239,227,.7); }
+.page.w14.p-scores .g-call { margin-top: 3px; font-size: 12px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: #ff8d94; }
+.page.w14.p-scores .g-call b { font-size: 18px; color: #fff; margin-left: 4px; }
+.page.w14.p-scores .g-foot { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr) 90px; column-gap: 10px; margin-top: 8px; align-items: stretch; }
+.page.w14.p-scores .gf { border-top: 2px solid rgba(244,239,227,.45); padding-top: 5px; display: flex; align-items: center; gap: 8px; }
+.page.w14.p-scores .gf b { font-size: 23px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+.page.w14.p-scores .gf span { font-family: Georgia, serif; font-style: italic; font-size: 12px; line-height: 1.12; }
+.page.w14.p-scores .gf.tape { background: #f2c230; color: #1b1a17; border: 0; padding: 3px 6px; transform: rotate(-3deg); justify-content: center; gap: 6px; }
+.page.w14.p-scores .gf.tape b { font-size: 26px; }
+.page.w14.p-scores .gf.tape span { font-family: var(--sans); font-style: normal; font-weight: 900; font-size: 11px; line-height: 1.05; letter-spacing: .06em; text-transform: uppercase; }
+
+.page.w14.p-scores .sups { display: flex; flex-direction: column; gap: 6px; }
+.page.w14.p-scores .sup { flex: 1 1 auto; border: 0; border-top: 4px solid #1b1a17; background: #fffdf6; padding: 2px 8px 4px; font-family: var(--sans); display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; align-content: center; }
+.page.w14.p-scores .sup small { white-space: nowrap; font-size: 11px; font-weight: 800; letter-spacing: -.01em; text-transform: uppercase; color: #b3202a; line-height: 1.1; }
+.page.w14.p-scores .sup > b { padding-left: 5px; font-size: 20px; font-weight: 900; line-height: 1.05; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.page.w14.p-scores .sup span { grid-column: 1 / -1; font-size: 11px; line-height: 1.2; }
+.page.w14.p-scores .sup strong { font-weight: 800; }
+
+.page.w14.p-scores .cols { display: grid; grid-template-columns: minmax(0, .93fr) minmax(0, 1.07fr); column-gap: 14px; align-items: start; }
+.page.w14.p-scores .sbh { font-family: var(--sans); font-size: 12px; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; color: #b3202a; border-bottom: 2px solid #1b1a17; padding-bottom: 3px; margin: 0 0 2px; }
+.page.w14.p-scores .res { display: grid; grid-template-columns: minmax(0, 1.04fr) 38px minmax(0, 1fr) 38px; column-gap: 6px; align-items: baseline; font-family: var(--sans); font-size: 11px; line-height: 1.2; letter-spacing: -.015em; padding: 2px 0; border-bottom: 1px solid #d6cdb8; white-space: nowrap; }
+.page.w14.p-scores .res b { font-weight: 800; overflow: hidden; }
+.page.w14.p-scores .res .sc { letter-spacing: 0; text-align: right; font-family: Georgia, serif; font-size: 11.5px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.page.w14.p-scores .res .l { color: #6a6257; overflow: hidden; }
+.page.w14.p-scores .res .sc.l { font-weight: 400; }
+.page.w14.p-scores table.st { width: 100%; border-collapse: collapse; margin-top: 7px; font-family: var(--sans); font-size: 11.5px; line-height: 1.15; }
+.page.w14.p-scores table.st th { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; text-align: left; color: #6a6257; padding: 1px 4px 2px; border-bottom: 2px solid #1b1a17; }
+.page.w14.p-scores table.st th.pf, .page.w14.p-scores table.st td.pf { text-align: right; }
+.page.w14.p-scores table.st td { padding: 1.5px 4px; border-bottom: 1px solid #d6cdb8; white-space: nowrap; }
+.page.w14.p-scores table.st td.rk { width: 38px; }
+.page.w14.p-scores table.st td.rk i { display: inline-block; min-width: 20px; text-align: center; font-style: normal; font-weight: 900; font-size: 11px; line-height: 15px; color: #6a6257; }
+.page.w14.p-scores table.st tr.in td.rk i { background: #b3202a; color: #fff; }
+.page.w14.p-scores table.st tr.in td.tm { font-weight: 800; }
+.page.w14.p-scores table.st td.wl { width: 40px; font-variant-numeric: tabular-nums; }
+.page.w14.p-scores table.st td.pf { width: 62px; font-family: Georgia, serif; font-weight: 700; font-variant-numeric: tabular-nums; }
+.page.w14.p-scores table.st td em { font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #b3202a; margin-left: 5px; }
+.page.w14.p-scores table.st tr.wc td { background: #f2c230; border-bottom: 1px solid #1b1a17; border-top: 1px solid #1b1a17; font-weight: 800; }
+.page.w14.p-scores table.st tr.wc td.rk i { background: #1b1a17; color: #f2c230; padding: 0 3px; }
+.page.w14.p-scores table.st tr.wc td em { color: #1b1a17; }
+.page.w14.p-scores table.st tr.wcreal td { background: rgba(242,194,48,.28); }
+.page.w14.p-scores table.st tr.wcreal td em { color: #6a6257; }
+
+.page.w14.p-scores .desk { display: grid; grid-template-columns: 214px minmax(0, 1fr); column-gap: 14px; border: 2px solid #1b1a17; background: #fffdf6; padding: 6px 12px 7px; align-items: center; }
+.page.w14.p-scores .desk small { font-family: var(--sans); font-style: normal; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #b3202a; white-space: nowrap; }
+.page.w14.p-scores .poll > small { display: block; }
+.page.w14.p-scores .poll .pq { font-weight: 900; font-size: 13.5px; line-height: 1.15; margin: 1px 0 3px; }
+.page.w14.p-scores .pb { display: grid; grid-template-columns: 28px minmax(0, 1fr) 16px; column-gap: 6px; align-items: center; font-family: var(--sans); font-size: 12px; font-weight: 800; margin-top: 2px; }
+.page.w14.p-scores .pb i { display: block; height: 13px; background: #1b1a17; }
+.page.w14.p-scores .pb.yes i { background: #b3202a; }
+.page.w14.p-scores .pb b { font-size: 15px; font-weight: 900; text-align: right; line-height: 1; }
+.page.w14.p-scores .dq { border-left: 2px solid #1b1a17; padding-left: 14px; }
+.page.w14.p-scores .dq .big { font-weight: 900; font-style: italic; font-size: 17.5px; line-height: 1.1; margin: 0; }
+.page.w14.p-scores .dq .mid { font-weight: 700; font-style: italic; font-size: 13.5px; line-height: 1.15; margin: 5px 0 0; }
+
+.page.w14.p-scores .g-foot .gf:first-child b{font-size:44px;line-height:.95}
+.page.w14.p-scores .st th{white-space:nowrap}
+
+.page.w14.p-scores .g-foot{grid-template-columns:1fr 1fr}
+.page.w14.p-scores .g-foot .gf b{font-size:44px;line-height:.95}
+.page.w14.p-scores .g-foot .gf span{font-size:15px}
+/* Week 14: .relrace (page 11: the relegation tournament as a five-lane race chart on ink: .rr-h = title quote and the rule, .rr-row = one team with a
+   seed .n, name .tm, a .bar whose inner i is the fill, and the total .pts, .rr-line = the red line under third place, .rr-f = an app error toast),
+   .supply (the pharmacy photo, the two big quotes, and the Ralph picture with its poster's caption), .round1 (next week's three pairings as ticket
+   strips with a bye line) and .brunch (a small photo short) */
+.page.w14.p-pointafter { --paper: #f4efe3; --ink: #1b1a17; background: #f4efe3; }
+.page.w14.p-pointafter .runhead { border-bottom: 2px solid #1b1a17; margin-bottom: 12px; }
+.page.w14.p-pointafter .runhead .sec { color: #b3202a; }
+.page.w14.p-pointafter .flow { gap: 12px; }
+.page.w14.p-pointafter .flow > * { flex: 0 0 auto; }
+.page.w14.p-pointafter .flow > .spacer { flex: 1 1 auto; margin-top: -12px; }
+
+.page.w14.p-pointafter .relrace { background: #1b1a17; color: #f4efe3; padding: 14px 16px 12px; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.page.w14.p-pointafter .rr-h { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 10px; }
+.page.w14.p-pointafter .rr-t { font: 900 30px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.02em; white-space: nowrap; }
+.page.w14.p-pointafter .rr-t small { display: block; font: 800 11px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #f2c230; margin-bottom: 6px; }
+.page.w14.p-pointafter .rr-t em { font: 700 11px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #cfc6b3; margin-left: 10px; }
+.page.w14.p-pointafter .rr-rule { font: 13px/1.3 Georgia, serif; color: #e9e2d2; max-width: 250px; text-align: right; }
+.page.w14.p-pointafter .rr-rule b { color: #f2c230; }
+.page.w14.p-pointafter .rr-row { display: grid; grid-template-columns: 22px 176px 1fr 86px; align-items: center; column-gap: 8px; height: 32px; }
+.page.w14.p-pointafter .rr-row .n { font-weight: 900; font-size: 20px; color: #f2c230; }
+.page.w14.p-pointafter .rr-row .tm { font-weight: 800; font-size: 15px; letter-spacing: .01em; white-space: nowrap; }
+.page.w14.p-pointafter .rr-row .bar { display: block; height: 22px; background: rgba(244,239,227,.1); }
+.page.w14.p-pointafter .rr-row .bar i { display: block; height: 100%; background: #f4efe3; }
+.page.w14.p-pointafter .rr-row .pts { font-weight: 900; font-size: 22px; text-align: right; font-variant-numeric: tabular-nums; letter-spacing: -.01em; }
+.page.w14.p-pointafter .rr-line { position: relative; height: 22px; margin: 2px -16px; }
+.page.w14.p-pointafter .rr-line::before { content: ""; position: absolute; left: 0; right: 0; top: 10px; border-top: 3px dashed #e23a45; }
+.page.w14.p-pointafter .rr-line span { position: absolute; left: 16px; top: 2px; background: #b3202a; color: #fff; font: 800 11px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .2em; text-transform: uppercase; padding: 4px 8px 3px; }
+.page.w14.p-pointafter .rr-f { display: flex; align-items: center; gap: 10px; margin-top: 10px; background: #f4efe3; color: #1b1a17; border-radius: 10px; padding: 8px 12px; }
+.page.w14.p-pointafter .rr-f .err { flex: 0 0 auto; width: 22px; height: 22px; border-radius: 50%; background: #b3202a; color: #fff; font: 900 15px/22px "Helvetica Neue", Helvetica, Arial, sans-serif; text-align: center; }
+.page.w14.p-pointafter .rr-f .eq { font: italic 700 15px/1.2 Georgia, serif; flex: 1 1 auto; }
+.page.w14.p-pointafter .rr-f .eb { flex: 0 0 auto; font: 700 11px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5b5346; }
+
+.page.w14.p-pointafter .supply { display: grid; grid-template-columns: 158px minmax(0, 1fr) 221px; column-gap: 16px; align-items: start; }
+.page.w14.p-pointafter .supply img { display: block; }
+.page.w14.p-pointafter .sp-ph { height: 280px; box-shadow: 0 0 0 1px #1b1a17; }
+.page.w14.p-pointafter .sp-mid { display: flex; flex-direction: column; height: 280px; }
+.page.w14.p-pointafter .sp-l { font: 800 11px/1.2 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #b3202a; border-top: 2px solid #1b1a17; padding-top: 7px; }
+.page.w14.p-pointafter .sp-q { font: italic 17px/1.25 Georgia, serif; margin-top: 8px; }
+.page.w14.p-pointafter .sp-by { font: 700 11px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5b5346; margin-top: 7px; }
+.page.w14.p-pointafter .sp-raw { font: 900 47px/0.92 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.035em; color: #b3202a; margin-top: auto; }
+.page.w14.p-pointafter .sp-ralph { display: flex; flex-direction: column; height: 280px; }
+.page.w14.p-pointafter .sp-ralph img { box-shadow: 0 0 0 1px #1b1a17; }
+.page.w14.p-pointafter .sp-cap { font: italic 700 16px/1.22 Georgia, serif; margin-top: 10px; }
+.page.w14.p-pointafter .sp-cap b { display: block; font: 700 11px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5b5346; margin-top: 7px; }
+
+.page.w14.p-pointafter .lastrow { display: grid; grid-template-columns: minmax(0, 1fr) 286px; column-gap: 16px; align-items: stretch; }
+.page.w14.p-pointafter .round1 { border: 2px solid #1b1a17; background: #fffdf8; padding: 9px 12px 8px; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.page.w14.p-pointafter .r1-h { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1b1a17; padding-bottom: 6px; margin-bottom: 2px; }
+.page.w14.p-pointafter .r1-h b { font-weight: 900; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+.page.w14.p-pointafter .r1-h span { font-weight: 700; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #b3202a; }
+.page.w14.p-pointafter .r1-m { display: grid; grid-template-columns: minmax(0, 1fr) 20px minmax(0, .82fr); align-items: center; height: 30px; border-bottom: 1px dashed #8d8473; font-weight: 800; font-size: 14px; white-space: nowrap; }
+.page.w14.p-pointafter .r1-m i, .page.w14.p-pointafter .r1-bye i { display: inline-block; width: 19px; height: 19px; line-height: 19px; text-align: center; background: #1b1a17; color: #f4efe3; font-style: normal; font-weight: 900; font-size: 12px; margin-right: 6px; }
+.page.w14.p-pointafter .r1-m em { font-style: normal; font-weight: 900; font-size: 12px; background: #f2c230; padding: 2px 4px 1px; margin-left: 6px; }
+.page.w14.p-pointafter .r1-m .v { font: italic 13px/1 Georgia, serif; color: #5b5346; text-align: center; }
+.page.w14.p-pointafter .r1-bye { font: italic 14px/1 Georgia, serif; padding-top: 7px; }
+.page.w14.p-pointafter .r1-bye i { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.page.w14.p-pointafter .brunch { display: grid; grid-template-columns: 114px minmax(0, 1fr); column-gap: 12px; align-items: stretch; }
+.page.w14.p-pointafter .brunch img { display: block; box-shadow: 0 0 0 1px #1b1a17; }
+.page.w14.p-pointafter .br-t { display: flex; flex-direction: column; }
+.page.w14.p-pointafter .br-l { font: italic 15px/1.2 Georgia, serif; border-top: 2px solid #1b1a17; padding-top: 7px; }
+.page.w14.p-pointafter .br-l b, .page.w14.p-pointafter .br-by { display: block; font: 700 11px/1 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5b5346; margin-top: 5px; font-style: normal; }
+.page.w14.p-pointafter .br-q { font: 900 27px/0.98 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.025em; margin-top: auto; }
+.page.w14.p-pointafter .colophon { font: 11px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: .02em; color: #5b5346; border-top: 2px solid #1b1a17; padding-top: 7px; margin-top: 0; }
+
+.page.w14.p-pointafter .supply { grid-template-columns: 180px minmax(0, 1fr) 221px; }
+.page.w14.p-pointafter .sp-ph, .page.w14.p-pointafter .sp-mid, .page.w14.p-pointafter .sp-ralph { height: 320px; }
+.page.w14.p-pointafter .sp-kit b { display: block; font: 900 17px/1.12 "Helvetica Neue", Helvetica, Arial, sans-serif; letter-spacing: -.01em; }
+.page.w14.p-pointafter .sp-kit { margin-top: 5px; }
+.page.w14.p-pointafter .sp-q { font-size: 16.5px; }
+.page.w14.p-pointafter .sp-raw { font-size: 44px; }
+.page.w14.p-pointafter .sp-cap { font-size: 18.5px; }
+.page.w14.p-pointafter .br-q { font-size: 32px; margin-top: 10px; }
+.page.w14.p-pointafter .rr-row { height: 28px; }
+.page.w14.p-pointafter .rr-row .bar { height: 19px; }
+.page.w14.p-pointafter .supply { grid-template-columns: 171px minmax(0, 1fr) 221px; }
+.page.w14.p-pointafter .sp-ph, .page.w14.p-pointafter .sp-mid, .page.w14.p-pointafter .sp-ralph { height: 304px; }
+
+.page.w14.p-pointafter .supply{grid-template-columns:171px 1fr 300px}
+.page.w14.p-pointafter .sp-q{margin-top:0;font-size:17px}
+.page.w14.p-pointafter .sp-cap{font-size:17px;line-height:1.15;margin-top:7px}
+.page.w14.p-pointafter .sp-raw{font-size:40px}
+
+.page.w14.p-pointafter .stock{display:grid;grid-template-columns:246px 1fr;column-gap:22px}
+.page.w14.p-pointafter .stock>img{display:block;box-shadow:0 0 0 1px #1b1a17}
+.page.w14.p-pointafter .st-r{display:flex;flex-direction:column}
+.page.w14.p-pointafter .st-r .sp-q{font-size:19px}
+.page.w14.p-pointafter .st-r .sp-raw{font-size:64px;margin-top:18px}
+.page.w14.p-pointafter .st-r .brunch{margin-top:auto;border-top:2px solid #1b1a17;padding-top:12px}
+.page.w14.p-pointafter .st-r .br-l{border-top:0;padding-top:0}
+.page.w14.p-pointafter .st-r .br-q{font-size:40px}
+.page.w14.p-pointafter .nx{display:grid;grid-template-columns:78px 1fr .95fr .95fr 1.05fr;border-top:3px solid #1b1a17;border-bottom:1px solid #1b1a17;font:800 14px/1.35 Arial,sans-serif}
+.page.w14.p-pointafter .nx>b{font:900 12px/1.2 Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#b3202a;padding:9px 0}
+.page.w14.p-pointafter .nx span{border-left:1px solid #1b1a17;padding:6px 8px;white-space:nowrap}
+.page.w14.p-pointafter .nx small{display:block;font:800 14px/1.35 Arial,sans-serif}
+.page.w14.p-pointafter .nx i{font:900 14px/1 Georgia,serif;color:#b3202a}
+.page.w14.p-pointafter .nx em{font:900 11px/1 Arial,sans-serif;background:#f2c230;padding:2px 3px}
+.page.w14.p-pointafter .stock{grid-template-columns:234px 1fr}
+
+.page.w14.p-pointafter .brunch{grid-template-columns:141px 1fr}
+.page.w14.p-pointafter .st-r .sp-raw{font-size:60px;margin-top:10px}
+
+.page.w14.p-pointafter .stock{grid-template-columns:206px 1fr}
+.page.w14.p-pointafter .sq{font:italic 700 20px/1.2 Georgia,serif}
+.page.w14.p-pointafter .sq q{quotes:none}
+.page.w14.p-pointafter .sq span{font:700 11px/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#5b5346;white-space:nowrap}
+.page.w14.p-pointafter .st-r .sp-raw{font-size:66px;margin-top:0}
+.page.w14.p-pointafter .ral{display:grid;grid-template-columns:243px 1fr;gap:14px;align-items:center;margin-top:auto;font:italic 700 20px/1.18 Georgia,serif}
+.page.w14.p-pointafter .ral img{display:block;box-shadow:0 0 0 1px #1b1a17}
+.page.w14.p-pointafter .ral b{display:block;font:700 11px/1 Arial,sans-serif;letter-spacing:.12em;color:#5b5346;text-transform:uppercase;margin-top:8px}
+
+.page.w14.p-pointafter .kit{font:900 47px/1 Georgia,serif;letter-spacing:-.02em;margin:0;white-space:nowrap}
+.page.w14.p-pointafter .hero{display:grid;grid-template-columns:250px 1fr;column-gap:24px}
+.page.w14.p-pointafter .hero img{display:block;box-shadow:0 0 0 2px #1b1a17}
+.page.w14.p-pointafter .h-r{display:flex;flex-direction:column}
+.page.w14.p-pointafter .h-by{font:800 12px/1 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5b5346;margin-bottom:7px}
+.page.w14.p-pointafter .h-by.r{margin-top:auto;border-top:3px solid #1b1a17;padding-top:10px}
+.page.w14.p-pointafter .h-q{font:italic 700 25px/1.16 Georgia,serif}
+.page.w14.p-pointafter .h-raw{font:900 88px/.88 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.045em;color:#b3202a}
+.page.w14.p-pointafter .rr-h2{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5px;font:14px/1.2 Georgia,serif}
+.page.w14.p-pointafter .rr-h2 b{font:900 18px/1 Arial,sans-serif;color:#f2c230}
+.page.w14.p-pointafter .rr-h2 em{font-style:normal;font-weight:700;color:#f2c230}
+.page.w14.p-pointafter .relrace{padding:11px 16px 10px}
+.page.w14.p-pointafter .rr-row{height:23px}
+.page.w14.p-pointafter .rr-row .bar{height:15px}
+.page.w14.p-pointafter .rr-row .pts{font-size:19px}
+.page.w14.p-pointafter .rr-line{height:20px;margin:0 -16px}
+.page.w14.p-pointafter .rr-f{margin-top:7px;padding:6px 12px}
+.page.w14.p-pointafter .nx{grid-template-columns:98px .95fr .95fr .95fr 1.05fr}
+.page.w14.p-pointafter .nx>b small{font:700 11px/1.2 Arial,sans-serif;letter-spacing:0;text-transform:none;color:#1b1a17}
+.page.w14.p-pointafter .rr-line{height:28px}
+.page.w14.p-pointafter .rr-line::before{top:12px}
+.page.w14.p-pointafter .rr-line span{top:4px}
+.page.w14.p-pointafter .rr-line span{top:6px}
+.page.w14.p-pointafter .rr-line::before{top:14px}
+.page.w14.p-pointafter .rr-h2 b{white-space:nowrap}
+
+.page.w14.p-pointafter .pack{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;font:900 19px/1 Arial,sans-serif;letter-spacing:-.01em;background:#f2c230;padding:12px 14px}
+.page.w14.p-pointafter .pack span::before{content:"";display:inline-block;width:13px;height:13px;border:3px solid #1b1a17;margin-right:8px;vertical-align:-3px}
+.page.w14.p-pointafter .pack{font-size:18px;padding:12px}
+.page.w14.p-pointafter .pack span{white-space:nowrap}
+.page.w14.p-pointafter .pack{font-size:16.5px;padding:13px}
+
 </style>
 <div class="rack">
 <!-- VOLUME COVER -->
@@ -3852,8 +4767,8 @@ table.stand .tg { font-family: Georgia, serif; font-style: italic; font-weight: 
     <div class="vol-mast">Lana Straw Weekly</div>
     <div class="vol-sub">The Straw &#183; The 2026 Season</div>
     <div class="vol-year">2026</div>
-    <div class="vol-grid ns"><div class="vol-tile"><img src="assets/week-01/15_amburgers_last_night_1542700608262242386.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Draft Weekend &amp; Week 1</b>One Last Night With the Hardware</div></div><div class="vol-tile"><img src="assets/week-02/wire_otter.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 2</b>Maybe You Should Make Sume Trades?</div></div><div class="vol-tile"><img src="assets/week-03/w3_maye.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 3</b>The Champion Is 0-3.</div></div><div class="vol-tile"><img src="assets/week-04/w4_htown_osteen.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 4</b>The Preparation H Messiah.</div></div><div class="vol-tile"><img src="assets/week-05/w5_tgnd_board.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 5</b>What Is Dead May Never Die.</div></div><div class="vol-tile"><img src="assets/week-06/w6_joker.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 6</b>Batman v Joker: Part II</div></div><div class="vol-tile"><img src="assets/week-07/w7_bush_fairytale.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 7</b>Once Upon a 7-0</div></div><div class="vol-tile"><img src="assets/week-08/w8_gators_arbys.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 8</b>Shut Up, Baby</div></div><div class="vol-tile"><img src="assets/week-09/w9_peens_charge.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 9</b>The Peens Are Coming</div></div><div class="vol-tile"><img src="assets/week-10/w10_breakup_cover.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 10</b>It&#x27;s Not a Rental</div></div><div class="vol-tile"><img src="assets/week-11/w11_cover.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 11</b>The Bush Was Sleeping</div></div><div class="vol-tile"><img src="assets/week-12/w12_cover_web.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 12</b>Bombs Away</div></div><div class="vol-tile"><img src="assets/week-13/w13_cover_telenovela.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 13</b>El Precio de Jefferson</div></div></div>
-    <div class="vol-foot">13 issues &#183; 185 pages &#183; through Week 13</div>
+    <div class="vol-grid ns"><div class="vol-tile"><img src="assets/week-01/15_amburgers_last_night_1542700608262242386.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Draft Weekend &amp; Week 1</b>One Last Night With the Hardware</div></div><div class="vol-tile"><img src="assets/week-02/wire_otter.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 2</b>Maybe You Should Make Some Trades?</div></div><div class="vol-tile"><img src="assets/week-03/w3_maye.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 3</b>The Champion Is 0-3.</div></div><div class="vol-tile"><img src="assets/week-04/w4_htown_osteen.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 4</b>The Preparation H Messiah.</div></div><div class="vol-tile"><img src="assets/week-05/w5_tgnd_board.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 5</b>What Is Dead May Never Die.</div></div><div class="vol-tile"><img src="assets/week-06/w6_joker.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 6</b>Batman v Joker: Part II</div></div><div class="vol-tile"><img src="assets/week-07/w7_bush_fairytale.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 7</b>Once Upon a 7-0</div></div><div class="vol-tile"><img src="assets/week-08/w8_gators_arbys.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 8</b>Shut Up, Baby</div></div><div class="vol-tile"><img src="assets/week-09/w9_peens_charge.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 9</b>The Peens Are Coming</div></div><div class="vol-tile"><img src="assets/week-10/w10_breakup_cover.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 10</b>It&#x27;s Not a Rental</div></div><div class="vol-tile"><img src="assets/week-11/w11_cover.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 11</b>The Bush Was Sleeping</div></div><div class="vol-tile"><img src="assets/week-12/w12_cover_web.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 12</b>Bombs Away</div></div><div class="vol-tile"><img src="assets/week-13/w13_cover_telenovela.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 13</b>El Precio de Jefferson</div></div><div class="vol-tile"><img src="assets/week-14/w14_cover_up.jpg" style="object-position:center 30%" alt=""/><div class="vt-cap"><b>Week 14</b>Who&#x27;s Up, Who&#x27;s Down</div></div></div>
+    <div class="vol-foot">14 issues &#183; 196 pages &#183; through Week 14</div>
   </div>
 </section>
 
@@ -3865,7 +4780,7 @@ table.stand .tg { font-family: Georgia, serif; font-style: italic; font-weight: 
       <p class="kicker">Season Volume</p>
       <h1 class="hed" style="font-size:34pt;">Every Week,<br/>In Order</h1>
       <p class="dek">One issue per week, bound in the order it happened. Page numbers carry the week, so W2 &#183; 04 is page 4 of Week 2.</p>
-      <div class="vol-toc"><div class="vol-row"><div class="vr-wk">W1</div><div class="vr-t"><b>One Last Night With the Hardware</b><span>Draft Weekend &amp; Week 1 &#183; closed 2026-09-15 &#183; 14 pages</span></div><div class="vr-p">3&#8211;16</div></div><div class="vol-row"><div class="vr-wk">W2</div><div class="vr-t"><b>Maybe You Should Make Sume Trades?</b><span>Week 2 &#183; closed 2026-09-23 &#183; 11 pages</span></div><div class="vr-p">17&#8211;27</div></div><div class="vol-row"><div class="vr-wk">W3</div><div class="vr-t"><b>The Champion Is 0-3.</b><span>Week 3 &#183; closed 2026-09-30 &#183; 13 pages</span></div><div class="vr-p">28&#8211;40</div></div><div class="vol-row"><div class="vr-wk">W4</div><div class="vr-t"><b>The Preparation H Messiah.</b><span>Week 4 &#183; closed 2026-10-07 &#183; 16 pages</span></div><div class="vr-p">41&#8211;56</div></div><div class="vol-row"><div class="vr-wk">W5</div><div class="vr-t"><b>What Is Dead May Never Die.</b><span>Week 5 &#183; closed 2026-10-14 &#183; 16 pages</span></div><div class="vr-p">57&#8211;72</div></div><div class="vol-row"><div class="vr-wk">W6</div><div class="vr-t"><b>Batman v Joker: Part II</b><span>Week 6 &#183; closed 2026-10-21 &#183; 18 pages</span></div><div class="vr-p">73&#8211;90</div></div><div class="vol-row"><div class="vr-wk">W7</div><div class="vr-t"><b>Once Upon a 7-0</b><span>Week 7 &#183; closed 2026-10-28 &#183; 16 pages</span></div><div class="vr-p">91&#8211;106</div></div><div class="vol-row"><div class="vr-wk">W8</div><div class="vr-t"><b>Shut Up, Baby</b><span>Week 8 &#183; closed 2026-11-04 &#183; 21 pages</span></div><div class="vr-p">107&#8211;127</div></div><div class="vol-row"><div class="vr-wk">W9</div><div class="vr-t"><b>The Peens Are Coming</b><span>Week 9 &#183; closed 2026-11-11 &#183; 12 pages</span></div><div class="vr-p">128&#8211;139</div></div><div class="vol-row"><div class="vr-wk">W10</div><div class="vr-t"><b>It&#x27;s Not a Rental</b><span>Week 10 &#183; closed 2026-11-18 &#183; 12 pages</span></div><div class="vr-p">140&#8211;151</div></div><div class="vol-row"><div class="vr-wk">W11</div><div class="vr-t"><b>The Bush Was Sleeping</b><span>Week 11 &#183; closed 2026-11-25 &#183; 11 pages</span></div><div class="vr-p">152&#8211;162</div></div><div class="vol-row"><div class="vr-wk">W12</div><div class="vr-t"><b>Bombs Away</b><span>Week 12 &#183; closed 2026-12-02 &#183; 12 pages</span></div><div class="vr-p">163&#8211;174</div></div><div class="vol-row"><div class="vr-wk">W13</div><div class="vr-t"><b>El Precio de Jefferson</b><span>Week 13 &#183; closed 2026-12-09 &#183; 11 pages</span></div><div class="vr-p">175&#8211;185</div></div></div>
+      <div class="vol-toc"><div class="vol-row"><div class="vr-wk">W1</div><div class="vr-t"><b>One Last Night With the Hardware</b><span>Draft Weekend &amp; Week 1 &#183; closed 2026-09-15 &#183; 14 pages</span></div><div class="vr-p">3&#8211;16</div></div><div class="vol-row"><div class="vr-wk">W2</div><div class="vr-t"><b>Maybe You Should Make Some Trades?</b><span>Week 2 &#183; closed 2026-09-23 &#183; 11 pages</span></div><div class="vr-p">17&#8211;27</div></div><div class="vol-row"><div class="vr-wk">W3</div><div class="vr-t"><b>The Champion Is 0-3.</b><span>Week 3 &#183; closed 2026-09-30 &#183; 13 pages</span></div><div class="vr-p">28&#8211;40</div></div><div class="vol-row"><div class="vr-wk">W4</div><div class="vr-t"><b>The Preparation H Messiah.</b><span>Week 4 &#183; closed 2026-10-07 &#183; 16 pages</span></div><div class="vr-p">41&#8211;56</div></div><div class="vol-row"><div class="vr-wk">W5</div><div class="vr-t"><b>What Is Dead May Never Die.</b><span>Week 5 &#183; closed 2026-10-14 &#183; 16 pages</span></div><div class="vr-p">57&#8211;72</div></div><div class="vol-row"><div class="vr-wk">W6</div><div class="vr-t"><b>Batman v Joker: Part II</b><span>Week 6 &#183; closed 2026-10-21 &#183; 18 pages</span></div><div class="vr-p">73&#8211;90</div></div><div class="vol-row"><div class="vr-wk">W7</div><div class="vr-t"><b>Once Upon a 7-0</b><span>Week 7 &#183; closed 2026-10-28 &#183; 16 pages</span></div><div class="vr-p">91&#8211;106</div></div><div class="vol-row"><div class="vr-wk">W8</div><div class="vr-t"><b>Shut Up, Baby</b><span>Week 8 &#183; closed 2026-11-04 &#183; 21 pages</span></div><div class="vr-p">107&#8211;127</div></div><div class="vol-row"><div class="vr-wk">W9</div><div class="vr-t"><b>The Peens Are Coming</b><span>Week 9 &#183; closed 2026-11-11 &#183; 12 pages</span></div><div class="vr-p">128&#8211;139</div></div><div class="vol-row"><div class="vr-wk">W10</div><div class="vr-t"><b>It&#x27;s Not a Rental</b><span>Week 10 &#183; closed 2026-11-18 &#183; 12 pages</span></div><div class="vr-p">140&#8211;151</div></div><div class="vol-row"><div class="vr-wk">W11</div><div class="vr-t"><b>The Bush Was Sleeping</b><span>Week 11 &#183; closed 2026-11-25 &#183; 11 pages</span></div><div class="vr-p">152&#8211;162</div></div><div class="vol-row"><div class="vr-wk">W12</div><div class="vr-t"><b>Bombs Away</b><span>Week 12 &#183; closed 2026-12-02 &#183; 12 pages</span></div><div class="vr-p">163&#8211;174</div></div><div class="vol-row"><div class="vr-wk">W13</div><div class="vr-t"><b>El Precio de Jefferson</b><span>Week 13 &#183; closed 2026-12-09 &#183; 11 pages</span></div><div class="vr-p">175&#8211;185</div></div><div class="vol-row"><div class="vr-wk">W14</div><div class="vr-t"><b>Who&#x27;s Up, Who&#x27;s Down</b><span>Week 14 &#183; closed 2026-12-16 &#183; 11 pages</span></div><div class="vr-p">186&#8211;196</div></div></div>
       <div class="spacer"></div>
     </div>
     <div class="folio"><span>The 2026 Volume</span><span class="pg">Vol &#183; 02</span></div>
@@ -5310,7 +6225,7 @@ table.stand .tg { font-family: Georgia, serif; font-style: italic; font-weight: 
             <h3>Contents</h3>
             <div class="toc-item"><span><span class="t">Drake Mayday</span><span class="d">The champion, 0-3</span></span><span class="p">03</span></div>
             <div class="toc-item"><span><span class="t">The Toilet Bowl Has Room</span><span class="d">Remedies, and a relationship</span></span><span class="p">04</span></div>
-            <div class="toc-item"><span><span class="t">He Made Sume Trades.</span><span class="d">Boom&#8217;s week, in order</span></span><span class="p">05</span></div>
+            <div class="toc-item"><span><span class="t">He Made Some Trades.</span><span class="d">Boom&#8217;s week, in order</span></span><span class="p">05</span></div>
             <div class="toc-item"><span><span class="t">Thinking About Bijan</span><span class="d">The Hineys&#8217; Thursday</span></span><span class="p">06</span></div>
             <div class="toc-item"><span><span class="t">Elsewhere in the Discord</span><span class="d">Time machines, Mayhem, family</span></span><span class="p">07</span></div>
             <div class="toc-item"><span><span class="t">Where the Party Is</span><span class="d">The Champeens</span></span><span class="p">08</span></div>
@@ -5472,7 +6387,7 @@ table.stand .tg { font-family: Georgia, serif; font-style: italic; font-weight: 
     <div class="flow">
       <div class="row-fixed">
         <p class="kicker">Boom Baum &#183; 1-2</p>
-        <h1 class="hed" style="font-size:34pt;">He Made Sume Trades.</h1>
+        <h1 class="hed" style="font-size:34pt;">He Made Some Trades.</h1>
         <p class="dek">Thursday he threatened the league with a robot. By Tuesday he had two trades, a win over the champion and a victory lap from the league&#8217;s newest engineer.</p>
       </div>
       <div class="body drop">
@@ -12252,7 +13167,7 @@ table.stand .tg { font-family: Georgia, serif; font-style: italic; font-weight: 
       <div class="row-fixed" style="border-top:3px solid var(--ink);margin-top:10px;padding-top:8px;display:grid;grid-template-columns:1fr 2.54in;gap:0 .2in;align-items:start;">
         <div>
           <p class="kicker" style="margin-bottom:3px;">Meanwhile, the son &#183; 2-8 &#183; Jerry 120.54, The Jackal 110.82</p>
-          <h1 class="hed" style="font-size:18pt;line-height:1.02;margin-bottom:5px;">&#8220;Call me me Damar Hamlin because I was dead and now I&#8217;m BACK!&#8221;</h1>
+          <h1 class="hed" style="font-size:18pt;line-height:1.02;margin-bottom:5px;">&#8220;Call me Damar Hamlin because I was dead and now I&#8217;m BACK!&#8221;</h1>
           <div class="body" style="font-size:9pt;line-height:1.4;">
             <p style="margin-bottom:5px;">&#8220;Stop the count&#8221;. &#8220;Never a doubt!!!!!&#8221; A winner needs an office. The fitness channel was empty, so Jerry put his name on the door and sent for the commissioner.</p>
           </div>
@@ -14668,6 +15583,554 @@ table.stand .tg { font-family: Georgia, serif; font-style: italic; font-weight: 
       </div>
     </div>
     <div class="folio"><span>Point After</span><span class="pg">W13 &#183; 11</span></div>
+  </div>
+</section>
+
+<!-- ============ WEEK 14 ============ -->
+<section class="page cover updn w14">
+  <div class="ud-up"><img src="assets/week-14/w14_cover_up.jpg" alt="The Hineys leap with a golden horseshoe in front of six mascots for the other playoff teams" style="width:816px;height:1020px"/></div>
+  <div class="ud-dn"><img src="assets/week-14/w14_cover_down.jpg" alt="Five mascots for the relegation teams stand in the basement" style="width:816px;height:459px"/></div>
+  <div class="ud-top"><span>The playoffs are set</span><span>Dec 16, 2026</span></div>
+  <div class="ud-mast"><b>Lana Straw Weekly</b><em>W14</em></div>
+  <div class="ud-hed">Who&#8217;s Up, Who&#8217;s Down</div>
+  <div class="ud-nu"><b style="left:60px">Jackin&#8217; Goff</b><b style="left:165px">The Bush</b><b style="left:268px">The WillieNillies</b><b class="st" style="left:393px">The Hineys</b><b style="left:527px">Fart Toot Squeek</b><b style="left:644px">Backdoor Heat</b><b style="left:748px">No Gold</b></div>
+  <div class="ud-cut"><span>In the playoffs &#9650;</span><span>&#9660; Relegation tournament</span></div>
+  <div class="ud-nd"><b style="left:80px">The Guy Next Door</b><b style="left:230px">H Town</b><b style="left:401px">Boom</b><b style="left:573px">Peens Bound n Down</b><b style="left:727px">The Scott Ramsays</b></div>
+  <div class="ud-in"><span><b>3</b>The Kicker Ransom</span><span><b>5</b>Rumpled Fourskin</span><span><b>6</b>One Bottle Deep</span><span><b>8</b>Monster Dong League</span></div>
+</section>
+<section class="page w14 p-letter">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">The Cut Line</span><span class="iss">WEEK 14 &#183; December 16, 2026</span></div>
+    <div class="flow">
+      <div class="cl-h"><h1>Seven In. Five Out.</h1><p>The table is set. Boom was already out, and Boom still decided the 6 seed.</p></div>
+      <div class="cl-g">
+        <div class="cl-b">
+          <div class="cl-t g">The playoffs<small>Yellow: Boom&#8217;s game decided it</small></div>
+          <div class="in"><i>1</i><b>The WillieNillies</b><u>12&#8209;2</u><em>Beat The Guy Next Door. Gets a bye.</em></div><div class="in"><i>2</i><b>Texas Tornado&#8217;s Bush</b><u>12&#8209;2</u><em>Beat the Hineys</em></div><div class="in"><i>3</i><b>No Gold, All Glory</b><u>10&#8209;4</u><em>Beat Peens Bound n Down</em></div><div class="in"><i>4</i><b>Backdoor Heat</b><u>7&#8209;7</u><em>Beat The Scott Ramsays</em></div><div class="in"><i>5</i><b>Jackin&#8217; Goff</b><u>7&#8209;7</u><em>Beat H Town</em></div><div class="in lk"><i>6</i><b>The Hineys</b><u>7&#8209;7</u><em>Lost. In anyway.</em></div><div class="in lk"><i>7</i><b>Fart Toot Squeek</b><u>6&#8209;8</u><em>Lost to Boom. In anyway.</em></div>
+          <div class="cut"><span>The cut line</span></div>
+          <div class="cl-t r">The relegation tournament</div>
+          <div class="in ou"><i>&#10005;</i><b>H Town</b><u>5&#8209;9</u><em>Lost to Jackin&#8217; Goff</em></div><div class="in ou lk"><i>&#10005;</i><b>Boom</b><u>5&#8209;9</u><em>Won. Out anyway.</em></div><div class="in ou"><i>&#10005;</i><b>Peens Bound n Down</b><u>5&#8209;9</u><em>Lost to No Gold</em></div><div class="in ou lk"><i>&#10005;</i><b>The Guy Next Door</b><u>4&#8209;10</u><em>Lost. Needed Boom to lose too.</em></div><div class="in ou"><i>&#10005;</i><b>The Scott Ramsays</b><u>4&#8209;10</u><em>Lost to Backdoor Heat</em></div>
+        </div>
+        <div class="cl-s">
+          <div class="mug"><img src="assets/week-14/w14_mugshot.jpg" alt="" style="width:264px;height:264px"/><span>Boom<br/><small>Not sorry</small></span></div>
+          <div class="mq"><q>What if it comes down to [Boom] choosing to play Josh Allen or not?!</q><span>The commissioner, before it did</span></div>
+          <div class="cl-c"><div><b>03</b><span>The Kicker Ransom</span></div><div><b>05</b><span>Rumpled Fourskin</span></div><div><b>06</b><span>One Bottle Deep</span></div><div><b>07</b><span>A Birthday Wish</span></div><div><b>08</b><span>Monster Dong League</span></div><div><b>09</b><span>Jerry Has a Hypothetical</span></div><div><b>10</b><span>Scoreboards</span></div><div><b>11</b><span>Point After</span></div></div>
+        </div>
+      </div>
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>Lana Straw Weekly &#183; Who&#8217;s up, who&#8217;s down</span><span class="pg">W14 &#183; 02</span></div>
+  </div>
+</section>
+<section class="page w14 p-ransom p-ransom1">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">The Kicker Ransom</span><span class="iss">WEEK 14 &#183; One Kicker &#183; Five Prices</span></div>
+    <div class="flow">
+      <div class="row-fixed">
+        <p class="kicker">The Lead &#183; Sunday Night</p>
+        <h1 class="hed">The Kicker Ransom</h1>
+        <p class="dek">Boom was out of the playoffs. He still got to pick who got in. So he named a price.</p>
+      </div>
+      <div class="row-fixed fork">
+        <div class="fk-h">Boom <b>vs.</b> Fart Toot Squeek &#183; the last game that mattered</div>
+        <div class="fk"><small>If Boom wins</small><b>The Hineys are in.</b><span>They keep the 6 seed.</span></div>
+        <div class="fk lose"><small>If Boom loses</small><b>The Guy Next Door is in.</b><span>The Hineys go to the relegation tournament.</span></div>
+        <div class="fk-why">The commissioner gets in either way.</div>
+      </div>
+      <div class="row-fixed hrow">
+        <div class="hostage">
+          <h3>THE HOSTAGE</h3>
+          <div class="hpic"><img src="assets/week-14/w14_hostage.jpg" alt="" style="width:204px;height:255px"/><span>I kick<br/>Monday</span></div>
+          <dl>
+            <dt>Name</dt><dd>Chris Boswell</dd>
+            <dt>Held by</dt><dd>Boom</dd>
+            <dt>Crime</dt><dd>None</dd>
+            <dt>Was told</dt><dd>No</dd>
+          </dl>
+        </div>
+        <div class="ladder">
+          <div class="gh">To <b>PLAY</b> the kicker, the Hineys pay Boom</div>
+          <div class="rg"><div class="amt">$10</div><div><span class="lab">The dare <i>Guy Next Door, to the Hineys</i></span><q>&#8220;Shiney take him to 10 I dare you&#8221;</q></div></div>
+          <div class="rg"><div class="amt">$3</div><div><span class="lab">The price <i>Boom</i></span><q>&#8220;$3 is the lowest I&#8217;ll go&#8221;</q></div></div>
+          <div class="rg"><div class="amt">$0</div><div><span class="lab">The offer <i>The Hineys</i></span><q>&#8220;I&#8217;m not bidding on you benching your kicker or not lol. That&#8217;s ridiculous&#8221;</q></div></div>
+          <div class="gh sit">To <b>SIT</b> him, The Guy Next Door pays Boom</div>
+          <div class="rg"><div class="amt">$4</div><div><span class="lab">The price <i>Boom</i></span><q>&#8220;I&#8217;ll take $4&#8221; &#8220;Innovation baby&#8221;</q></div></div>
+          <div class="rg"><div class="amt">$1</div><div><span class="lab">The offer <i>The Guy Next Door</i></span><q>&#8220;I&#8217;ll give you 1 for it boom&#8221;</q></div></div>
+        </div>
+      </div>
+      <div class="row-fixed brow">
+        <div class="idea">
+          <small>Whose idea was this</small>
+          <p>&#8220;If boom doesn&#8217;t win with Allen the 200iq play is to bench the kicker&#8221;</p>
+          <span class="who">The Guy Next Door</span>
+          <span class="gain">Also the team that gets in if the kicker sits</span>
+          <p class="sm">&#8220;I just want boom to have the power&#8221;</p>
+        </div>
+        <div class="victim">
+          <small>Statement from the Hineys</small>
+          <p>&#8220;Benching players to collude and blackmail me&#8221;</p>
+          <p>&#8220;Not cool at all and yall should be ashamed&#8221;</p>
+          <p class="sm"><i>Boom&#8217;s reply</i>&#8220;Shiney it&#8217;s relegation or not&#8221;</p>
+        </div>
+      </div>
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>The Kicker Ransom</span><span class="pg">W14 &#183; 03</span></div>
+  </div>
+</section>
+<section class="page w14 p-ransom p-ransom2">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">The Kicker Ransom</span><span class="iss">WEEK 14 &#183; Boom 112.34 &#183; Fart Toot Squeek 96.54</span></div>
+    <div class="flow">
+      <div class="row-fixed">
+        <p class="kicker">The Ransom &#183; Part Two</p>
+        <h1 class="hed">Then Josh Allen Paid It</h1>
+        <p class="dek">Boom&#8217;s own quarterback kept scoring until the kicker was worth nothing.</p>
+      </div>
+      <div class="row-fixed climb">
+        <svg viewBox="0 0 704 314" role="img" aria-label="A chart: Boom's score climbs in steps from far below a red line marked 96.54 to well above it, ending at 105.34.">
+          <g stroke="#2a2e36" stroke-width="1"><line x1="0" y1="100" x2="704" y2="100"/><line x1="0" y1="220" x2="704" y2="220"/><line x1="0" y1="280" x2="704" y2="280"/></g>
+          <line x1="0" y1="160" x2="704" y2="160" stroke="#ff4b57" stroke-width="3" stroke-dasharray="10 7"/>
+          <polyline fill="none" stroke="#f2c230" stroke-width="5" stroke-linejoin="round" points="16,312 70,312 70,298 128,298 128,278 190,278 190,254 246,254 246,226 300,226 300,196 352,196 352,167 408,167 408,144 462,144 462,130 520,130 520,116 578,116 578,100 640,100"/>
+          <circle cx="160" cy="278" r="12" fill="#f2c230"/><text x="160" y="283" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-size="14" fill="#1b1a17">1</text>
+          <circle cx="380" cy="167" r="12" fill="#f2c230"/><text x="380" y="172" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-size="14" fill="#1b1a17">2</text>
+          <circle cx="491" cy="130" r="12" fill="#f2c230"/><text x="491" y="135" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-size="14" fill="#1b1a17">3</text>
+          <circle cx="646" cy="100" r="8" fill="#fff" stroke="#f2c230" stroke-width="4"/>
+          </svg>
+        <div class="cl-h"><span>Boom&#8217;s score, Sunday night &#183; not to scale</span><em>Josh Allen: 38.64</em></div>
+        <div class="line" style="top:142px">96.54 &#183; Fart Toot Squeek &#183; the number to beat</div>
+        <div class="fl" style="left:16px;top:184px;width:170px"><b class="n">1</b>&#8220;I mean let&#8217;s just hope Josh Allen puts up another 10 points then it doesn&#8217;t matter&#8221;<span class="who">The Hineys</span></div>
+        <div class="pay">
+          <p><b class="n">2</b>&#8220;There&#8217;s still like a 0.3 point gap&#8221;</p><span class="who">The Hineys, sweating</span>
+          <p class="mid">&#8220;Pay me&#8221; &#8220;I&#8217;ll sit him&#8221;</p><span class="who">Boom, not sweating</span>
+        </div>
+        <div class="end">Boom, before the kicker played<b>105.34</b></div>
+        <div class="fl" style="left:452px;top:188px;width:236px"><b class="n">3</b>&#8220;Just intercept it! Damn&#8221;<span class="who">The Guy Next Door</span></div>
+        <div class="final"><small>Final</small><span>Boom <b>112.34</b></span><span>Fart Toot Squeek <b>96.54</b></span></div>
+      </div>
+      <div class="row-fixed prow">
+        <div class="rcpt">
+          <h3>BOOM&#8217;S KICKER RANSOM</h3>
+          <div class="sub">FINAL RECEIPT</div>
+          <div class="r tot"><span>COLLECTED</span><span>$0.00</span></div>
+          <div class="stamp">Kicker released unharmed</div>
+          <div class="r"><span>Kicker scored</span><span>7</span></div>
+          <div class="r"><span>Boom won by</span><span>15.80</span></div>
+          <div class="r"><span>Won by, no kicker</span><span>8.80</span></div>
+          <div class="ft">NO REFUNDS. NOTHING TO REFUND.</div>
+        </div>
+        <div class="side">
+          <div class="thanks">
+            <div><span class="b">&#8220;I love Josh Allen!&#8221;</span><span class="who">The Hineys, in the playoffs</span></div>
+            <div class="l2"><span class="b r">&#8220;Me too. Thanks Robert&#8221;</span><span class="who">Boom, to the WillieNillies&#8217; owner</span></div>
+          </div>
+          <p class="note">The WillieNillies traded Josh Allen to Boom on Dec. 1. They threw in <b>$3</b>. That is $3 more than the kicker made him.</p>
+          <img class="freed" src="assets/week-14/w14_freed.jpg" alt="" style="width:306px;height:172px"/>
+        </div>
+      </div>
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>The Kicker Ransom</span><span class="pg">W14 &#183; 04</span></div>
+  </div>
+</section>
+<section class="page w14 p-seven">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">The Hineys</span><span class="iss">WEEK 14 &#183; New Name &#183; Old Complaint</span></div>
+    <div class="flow">
+      <div class="row-fixed ncert">
+        <p class="c-top">League Office of Name Changes &#183; Certificate</p>
+        <p class="c-sm">Boom won, so Boom got to rename the six seed. Once <s>the Hineys</s>, now</p>
+        <h1 class="c-name">Rumpled <span class="kf">F</span>ourskin</h1>
+        <div class="c-two">
+          <div class="c-bet">
+            <h4>NCT = name change</h4>
+            <p><b>Hineys</b>&#8220;[Boom] if you win this week, I&#8217;ll give you an NCT for my team for the rest of the year.&#8221;</p>
+            <p><b>Boom</b>&#8220;Done&#8221;</p>
+            <div class="c-sign"><div class="sig"><i>Boom</i><span>Named by</span></div><div class="seal">NCT<br/>PAID</div></div>
+          </div>
+          <div class="c-name2">
+            <h4>The naming</h4>
+            <p><b>Hineys</b><span>&#8220;What&#8217;s my playoff name Sir [Boom] ?&#8221;</span></p>
+            <p class="big"><b>Boom</b><span>&#8220;Try Rumpled Foreskin&#8221;</span></p>
+            <p class="mid"><b>Hineys</b><span>&#8220;I can only put it if I misspell it.&#8221;</span></p>
+            <p class="big"><b>Boom</b><span>&#8220;4Skin&#8221;</span></p>
+            <p class="big"><b>Hineys</b><span>&#8220;Fourskin worked&#8221;</span></p>
+            <p><b>Boom</b><span>&#8220;Ok. I may want to change it each week&#8221;</span></p>
+            <p><b>Hineys</b><span>&#8220;Have at it.&#8221;</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="row-fixed mrow">
+        <figure class="bound">
+          <img src="assets/week-14/w14_playoff_bound.jpg" alt="A bald, bearded man on a Gotham rooftop holds a sign reading Playoff Bound! while a searchlight throws a glowing butt onto the clouds like a Bat-signal." style="width:540px;height:297px;object-fit:fill;"/>
+        </figure>
+        <div class="side">
+          <p class="xmas">&#8220;Why am I the villain?&#8221;</p>
+          <span class="who">Rumpled Fourskin</span>
+          <p class="lodge">&#8220;The Golden Horseshoe remains lodged deep inside the Hineys.&#8221;</p>
+          <span class="who">Rumpled Fourskin, Monday</span>
+        </div>
+      </div>
+      <div class="row-fixed seven">
+        <div class="badge"><b>+7</b><span>points</span></div>
+        <div class="sv">
+          <p class="rl7">Higher seeds get <b>7 free points</b> in Round 1. The Hineys lost, and still got them.</p>
+          <p class="now">&#8220;I want my hard fought 7 points&#8221; <span class="who">Rumpled Fourskin</span></p>
+          <p class="idiots">&#8220;Sucks to be 4 or 5 seeds. Yall should&#8217;ve scored less points like Shiney. Ya idiots!&#8221; <span class="who">The WillieNillies, 1 seed</span></p>
+        </div>
+      </div>
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>Rumpled Fourskin</span><span class="pg">W14 &#183; 05</span></div>
+  </div>
+</section>
+<section class="page w14 p-england">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">Listening Party of One</span><span class="iss">WEEK 14 &#183; The Bush talks back</span></div>
+    <div class="flow">
+      <div class="en-head">
+        <p class="kicker">Thursday night &#183; somewhere in England</p>
+        <h1 class="hed">One Bottle Deep</h1>
+        <p class="dek">The Bush put the show on and talked back to it for 70 minutes. It could not hear him.</p>
+      </div>
+
+      <div class="cellar">
+        <svg class="bottle" width="150" height="574" viewBox="0 0 150 574" aria-hidden="true">
+          <defs><clipPath id="enb"><path d="M57 0h36v56c0 30 45 34 45 72v428c0 10-6 16-16 16H28c-10 0-16-6-16-16V128c0-38 45-42 45-72z"/></clipPath></defs>
+          <g clip-path="url(#enb)"><rect x="0" y="0" width="150" height="94" fill="#4d0d18"/><rect x="0" y="94" width="150" height="82" fill="#6a1322"/><rect x="0" y="176" width="150" height="52" fill="#87202f"/><rect x="0" y="228" width="150" height="72" fill="#a53a48"/><rect x="0" y="300" width="150" height="78" fill="#c56f7a"/><rect x="0" y="378" width="150" height="134" fill="#dda3a9"/><rect x="0" y="512" width="150" height="62" fill="#f0d8da"/><rect x="57" y="0" width="36" height="24" fill="#f2c230"/>
+            <g stroke="#1b1a17" stroke-width="2.5" stroke-dasharray="7 5"><line x1="0" x2="150" y1="94" y2="94"/><line x1="0" x2="150" y1="176" y2="176"/><line x1="0" x2="150" y1="228" y2="228"/><line x1="0" x2="150" y1="300" y2="300"/><line x1="0" x2="150" y1="378" y2="378"/><line x1="0" x2="150" y1="512" y2="512"/></g>
+            <rect x="20" y="136" width="9" height="420" rx="4" fill="#fff" opacity=".3"/>
+          </g>
+          <path d="M57 0h36v56c0 30 45 34 45 72v428c0 10-6 16-16 16H28c-10 0-16-6-16-16V128c0-38 45-42 45-72z" fill="none" stroke="#1b1a17" stroke-width="4"/>
+          <g font-family="Arial,Helvetica,sans-serif" font-weight="900" text-anchor="middle" letter-spacing="1"><text x="75" y="124" font-size="12" fill="#f2c230">LEVEL</text><text x="75" y="150" font-size="18" fill="#fff">SHARP</text><text x="75" y="213" font-size="15" fill="#fff">LOYAL</text><text x="75" y="270" font-size="15" fill="#fff">REBEL</text><text x="75" y="345" font-size="17" fill="#1b1a17">SORRY</text><text x="75" y="452" font-size="22" fill="#b3202a">AT WAR</text><text x="75" y="545" font-size="15" fill="#1b1a17">IN LOVE</text></g>
+        </svg>
+        <div class="pours">
+          <div class="pour p0" style="height:94px;">
+            <span class="cue">Cork out</span>
+            <q>&#8220;Am I the only one a bottle of wine deep listening to the podcast?&#8221;</q>
+          </div>
+          <div class="pour" style="height:82px;">
+            <span class="cue">Jerry was the guest.</span>
+            <q>&#8220;[Jerry] you don&#8217;t sound old enough to be in this league. Has [the commissioner] checked your ID?&#8221;</q>
+            <span class="back"><b>Hineys</b> &#8220;I think he has the voice of a Cherub. I want him to read history books to me.&#8221;</span>
+          </div>
+          <div class="pour" style="height:52px;">
+            <span class="cue">Jerry said he faked a text from the commissioner.</span>
+            <q>&#8220;No, everything [the commissioner] has ever texted is true&#8221;</q>
+          </div>
+          <div class="pour" style="height:72px;">
+            <span class="cue">Jerry asked who Mac Attack is.</span>
+            <q>&#8220;[Jerry] please burn [the] league down next year. Mac Attack isn&#8217;t real.&#8221;</q>
+          </div>
+          <div class="pour" style="height:78px;">
+            <q>&#8220;All in all I&#8217;m so fucking sorry. I feel horrible for not knowing the $180 minimum rule. If yall vote to relegate me as a punishment I understand&#8230;&#8221;</q>
+          </div>
+          <div class="pour war" style="height:134px;">
+            <span class="cue">A minute later. Jerry had asked about relegating the commissioner.</span>
+            <q>&#8220;[Jerry] wait, you&#8217;re voting for me to get relegated? Fuck you and your mom. I will make your world HELL&#8221;</q>
+            <span class="back"><b>Jerry</b> &#8220;What!? No!&#8221;</span>
+          </div>
+          <div class="pour" style="height:62px;">
+            <span class="cue">Then the mood turned again.</span>
+            <q>&#8220;Props to [the commissioner] for work to make this league work. We love you brother!&#8221;</q>
+          </div>
+        </div>
+      </div>
+
+      <div class="empty">
+        <div class="lcol">
+        <div class="player">
+          <div class="pl-top"><b>Now playing</b><span>League of Record &#183; S05 EP14</span><i>1:49:46</i></div>
+          <q>&#8220;Wait. There is another 90 minutes left on this podcast?&#8221;</q>
+          <div class="pl-bar"><span class="done"></span><span class="rest">the part he slept through</span></div>
+        </div>
+        <div class="desk"><b>Message for the guest in bed</b><q>&#8220;[the Bush] what hotel are you staying at so I can have the front desk bring you some Advil and electrolytes&#8221;</q><i>Jerry</i></div>
+        </div>
+        <div class="lastcall">
+          <b class="lc-h">Bottle empty</b>
+          <q>&#8220;Yeah, I cannot stay awake for the rest. I&#8217;m going to bed.&#8221;</q>
+          <q>&#8220;Good night Lana Straw&#8221;</q>
+          <q>&#8220;Cheers from England&#8221;</q>
+        </div>
+      </div>
+
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>Lana Straw Weekly &#183; Week 14</span><span class="pg">W14 &#183; 06</span></div>
+  </div>
+</section>
+<section class="page w14 p-airwaves">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">On the Airwaves</span><span class="iss">WEEK 14 &#183; League of Record, S05 EP14</span></div>
+    <div class="flow">
+      <div class="aw-head">
+        <p class="kicker">Guest: Jerry &#183; Hosts: the commissioner and Amburgers</p>
+        <h1 class="hed">The Commissioner Makes a Wish</h1>
+<p class="dek">Justin Jefferson is back on the Hineys, and it&#8217;s partly the commissioner&#8217;s fault. Then Jefferson won the Hineys their Week 13 game.</p>
+      </div>
+      <div class="face">
+        <div class="cm"><svg class="hat" viewBox="0 0 120 130" width="120" height="130"><path d="M60 14 L112 118 Q60 134 8 118 Z" fill="#fffdf6" stroke="#1b1a17" stroke-width="4"/><circle cx="58" cy="52" r="9" fill="#b3202a"/><circle cx="40" cy="86" r="10" fill="#2c6fd6"/><circle cx="76" cy="80" r="10" fill="#f2c230"/><circle cx="60" cy="112" r="9" fill="#2c7d3a"/><circle cx="94" cy="108" r="8" fill="#b3202a"/><circle cx="24" cy="112" r="7" fill="#f2c230"/><circle cx="60" cy="14" r="13" fill="#f2c230" stroke="#1b1a17" stroke-width="3"/></svg><img src="assets/week-14/w14_commish.jpg" alt="The commissioner, grinning" style="width:260px;height:471px"/></div>
+        <div class="say"><b class="wb">The commissioner</b><q class="w1">&#8220;I&#8217;m hoping Justin Jefferson gets hurt.&#8221;</q>
+          <img src="assets/week-14/w14_cake.jpg" alt="A birthday cake topped with a football figurine on crutches" style="width:404px;height:303px"/></div>
+      </div>
+      <div class="wsay">
+        <div class="w2"><span><b>The commissioner</b><q>&#8220;It&#8217;s a darker longing.&#8221;</q></span><span><b>Jerry</b><q>&#8220;That is dark.&#8221;</q></span></div>
+      </div>
+      <div class="nap"><h3>Amburgers Slept Through Waivers. Twice.</h3>
+        <p><b>Amburgers</b><q>&#8220;I wake up at five &#8230; and I fell asleep again.&#8221;</q></p><p><b>Jerry</b><q>&#8220;Narcolepsy? What are you doing?&#8221;</q></p></div>
+      <div class="strip">
+        <b class="s-h">Pod<br/>picks</b>
+        <div class="pk"><i>&#10003;</i><span>Backdoor Heat beats The Scott Ramsays<em>96.78 to 81.56</em></span></div>
+        <div class="pk"><i>&#10003;</i><span>Prime Lime Time catches Neaux Gold<em>129.78 to 95.24</em></span></div>
+        <div class="pk no"><i>&#10007;</i><span>The Hineys lose and miss out<em>lost, got in anyway</em></span></div>
+        <div class="pk no"><i>&#10007;</i><span>Boom might bench Josh Allen<em>Allen played, 38.64</em></span></div>
+      </div>
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>Lana Straw Weekly &#183; Week 14</span><span class="pg">W14 &#183; 07</span></div>
+  </div>
+</section>
+<section class="page w14 p-dong">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">Business</span><span class="iss">WEEK 14 &#183; One bold blueprint</span></div>
+    <div class="flow">
+      <div class="dg-head">
+        <p class="kicker">Investor presentation &#183; Confidential</p>
+        <h1 class="hed">The Monster Dong League</h1>
+        <p class="dek">Amburgers got relegated last year. This is his plan. He says it changes fantasy football <q>&#8220;forever.&#8221;</q></p>
+      </div>
+
+      <div class="deck">
+        <div class="dk-h"><b>The Sizing Chart</b><span>24 teams &#183; 3 leagues &#183; 1 player pool</span></div>
+        <table class="dk-t">
+          <tr><th class="l">League</th><th>Teams</th><th>Drafts</th><th>Rookies</th><th>Budget</th></tr>
+          <tr class="xl"><td class="l"><b>Monster Dong</b></td><td>8</td><td>First</td><td>No</td><td>$300</td></tr>
+          <tr class="bar xl"><td colspan="5"><i style="width:100%"></i></td></tr>
+          <tr class="md"><td class="l"><b>Peens</b></td><td>8</td><td>Second</td><td>No</td><td>$200</td></tr>
+          <tr class="bar md"><td colspan="5"><i style="width:41%"></i></td></tr>
+          <tr class="xs"><td class="l"><b>Micro Peens</b></td><td>8</td><td>Last</td><td><u>Only them</u></td><td>$100</td></tr>
+          <tr class="bar xs"><td colspan="5"><i style="width:13px"></i><em>actual size</em></td></tr>
+        </table>
+        <div class="dk-f">
+          <span><b>1 pool</b>Drafted once, gone for all.</span>
+          <span><b>23 partners</b>Trade with any team.</span>
+          <span><b>1 keeper</b>It moves with you.</span>
+          <span><b>2 up, 2 down</b>Every league.</span>
+        </div>
+      </div>
+
+      <div class="fit">
+        <div class="ft-h">Official Fit Guide <span>Read before ordering</span></div>
+        <div class="ft-b">
+          <p class="a"><q>&#8220;It&#8217;s not about the size, it&#8217;s about how you use it.&#8221;</q><small>Jerry</small></p>
+          <p class="b"><q>&#8220;Says someone with a small roster&#8221;</q><small>Jackin' Goff</small></p>
+          <p class="c"><q>&#8220;&#8216;Help my roster is negative!&#8217; A peens league autobiography&#8221;</q><small>Jerry</small></p>
+        </div>
+      </div>
+
+      <div class="dg-bot">
+        <div class="focus">
+          <div class="fo-h">Customer Research</div>
+          <p><q>&#8220;I want to hear about micro peens. That sounds like a league I would have a lot in common with&#8221;</q><small>The Bush</small></p>
+        </div>
+        <div class="risk">
+          <div class="rk-h">Questions From the Board</div>
+          <p class="rk-q"><small>The commissioner</small><q>&#8220;My first fantasy season was in an 8-team league ... and it was not that fun.&#8221;</q></p>
+          <p class="rk-a"><small>Amburgers</small><q>&#8220;Well I&#8217;m sure that league sucked. This one won&#8217;t.&#8221;</q></p>
+        </div>
+      </div>
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>The Monster Dong League</span><span class="pg">W14 &#183; 08</span></div>
+  </div>
+</section>
+<section class="page w14 p-champeens">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">The Champeens</span><span class="iss">WEEK 14 &#183; Seven clubs are in</span></div>
+    <div class="flow">
+      <div class="ch-head">
+        <p class="kicker">Meanwhile, downstairs</p>
+        <h1 class="hed">Jerry Has a Hypothetical</h1>
+        <p class="dek">Jerry asked who would gain if he dropped his best players. The bot called him back.</p>
+      </div>
+
+      <div class="call">
+        <div class="thread">
+          <p class="m jr"><small>Jerry</small><q>&#8220;hypothetically if I started dropping my best players, who would benefit most from those pickups. Hypothetically speaking, of course.&#8221;</q></p>
+          <p class="m am big"><small>Amburgers</small><q>&#8220;There is no hypothetical.&#8221;</q></p>
+          <p class="m jr"><small>Jerry</small><q>&#8220;Bro don&#8217;t be a wet blanket on my hypothetical.&#8221;</q></p>
+          <p class="m am big"><small>Amburgers</small><q>&#8220;I&#8217;ll wet blanket all over you&#8221;</q></p>
+        </div>
+        <div class="phone">
+          <span class="ph-in">Incoming call</span>
+          <span class="ph-av">LS</span>
+          <b class="ph-id">Lana Straw Bot</b>
+          <q class="ph-s">&#8220;What I <i>do</i> have are a very particular set of skills.&#8221;</q>
+          <q class="ph-q">&#8220;I will find you. And I will relegate you.&#8221;</q>
+          <span class="ph-btn"><i class="no"><b>&#128222;</b>Decline</i><i class="yes"><b>&#128222;</b>Answer</i></span>
+        </div>
+      </div>
+
+      <div class="lastpl">
+        <div class="lpic"><i class="a">Prime Lime Time</i><i class="b">Neaux Gold</i><img src="assets/week-14/w14_lastin.jpg" alt="A battered lime squeezes in through the pet door of a fancy party while an orange is locked outside" style="width:384px;height:216px"/></div>
+        <div><b class="lp-h">Last Place Is In</b><span class="lp-s">Prime Lime Time: 12th of 12, in the playoffs</span>
+          <div class="lp-f"><span><b>4&#8209;10</b>record</span><span class="red"><b>9.66</b>points to spare</span></div>
+          <p>The 7 seed goes on points. Neaux Gold had two more wins, and Neaux Gold is out.</p></div>
+      </div>
+
+      <div class="r1row">
+        <b class="r1-h">Champeens<br/>Round 1</b>
+        <span><i>1</i> Amburgers<small>bye</small></span>
+        <span><i>2</i> Chase Is My Leader<small><i>5</i> OKC Schlegstas</small></span>
+        <span class="hot"><i>3</i> The Dirges<small><i>4</i> Carlie Irsay</small></span>
+        <span><i>6</i> Otter<small><i>7</i> Prime Lime Time</small></span>
+      </div>
+      <div class="r1row">
+        <b class="r1-h">Premier<br/>Round 1</b>
+        <span><i>1</i> The WillieNillies<small>bye</small></span>
+        <span><i>2</i> The Bush<small><i>5</i> Jackin&#8217; Goff</small></span>
+        <span><i>3</i> No Gold<small><i>4</i> Backdoor Heat</small></span>
+        <span><i>6</i> Fourskin<small><i>7</i> Fart Toot Squeek</small></span>
+      </div>
+      <div class="spacer"></div>
+    </div>
+    <div class="folio"><span>The Champeens</span><span class="pg">W14 &#183; 09</span></div>
+  </div>
+</section>
+<section class="page w14 p-scores">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">Scoreboards</span><span class="iss">WEEK 14 &#183; The Ransom</span></div>
+    <div class="flow">
+      <div class="row-fixed top">
+        <h1 class="hed">Kirk Cousins Scored 3.54</h1>
+        <p class="dek">He was the commissioner&#8217;s quarterback. Boom had Josh Allen.</p>
+      </div>
+
+      <div class="row-fixed hero">
+        <div class="gotw">
+          <div class="g-top"><span>Premier Game of the Week</span><span>Boom by 15.80</span></div>
+          <div class="g-nm">Boom <small>5-9</small></div>
+          <div class="g-row win">
+            <div class="g-track"><i class="qb" style="width:34.4%;"><u>Josh Allen</u><b>38.64</b></i><i class="rest" style="width:65.6%;"><u>Everybody else</u><b>73.70</b></i></div>
+            <div class="g-sc">112.34</div>
+          </div>
+          <div class="g-nm lose">Fart Toot Squeek <small>6-8</small></div>
+          <div class="g-row lose">
+            <div class="g-track"><i class="qb sliver" style="width:3.15%;"></i><i class="rest" style="width:82.78%;"><u>Everybody else</u><b>93.00</b></i></div>
+            <div class="g-sc">96.54</div>
+          </div>
+          <div class="g-call">&#9650; Kirk Cousins, quarterback <b>3.54</b></div>
+          <div class="g-foot">
+            <div class="gf"><b>35.10</b><span>between the<br/>quarterbacks</span></div>
+            <div class="gf"><b>15.80</b><span>Boom&#8217;s<br/>win</span></div>
+          </div>
+        </div>
+        <div class="sups">
+          <div class="sup"><small>High score</small><b>157.22</b><span><strong>Texas Tornado&#8217;s Bush.</strong> Chuba Hubbard had 39.5.</span></div>
+          <div class="sup"><small>Low score</small><b>76.56</b><span><strong>H-Town Holy Rollers.</strong> Two starters at 0.0.</span></div>
+          <div class="sup"><small>Closest, Premier</small><b>15.22</b><span><strong>Backdoor Heat</strong> over The Scott Ramsays, 96.78 to 81.56.</span></div>
+          <div class="sup"><small>Closest, Champeens</small><b>1.74</b><span><strong>Neaux Gold, All Glory</strong> over Otter, 95.24 to 93.50.</span></div>
+        </div>
+      </div>
+
+      <div class="row-fixed cols">
+        <div class="col">
+          <h2 class="sbh">Premier &#183; Week 14</h2>
+          <div class="res"><b>Texas Tornado&#8217;s Bush</b><span class="sc">157.22</span><span class="l">Rumpled Fourskin</span><span class="sc l">132.46</span></div>
+          <div class="res"><b>The WillieNillies</b><span class="sc">153.68</span><span class="l">The Guy Next Door</span><span class="sc l">102.88</span></div>
+          <div class="res"><b>No Gold, All Glory</b><span class="sc">144.64</span><span class="l">Peens Bound n Down</span><span class="sc l">99.38</span></div>
+          <div class="res"><b>Jackin&#8217; Goff</b><span class="sc">115.34</span><span class="l">H-Town Holy Rollers</span><span class="sc l">76.56</span></div>
+          <div class="res"><b>Boom Baum</b><span class="sc">112.34</span><span class="l">Fart Toot Squeek</span><span class="sc l">96.54</span></div>
+          <div class="res"><b>Backdoor Heat</b><span class="sc">96.78</span><span class="l">The Scott Ramsays</span><span class="sc l">81.56</span></div>
+          <table class="st" data-flight="Premier">
+            <tr><th>Seed</th><th class="tm">Premier &#183; final</th><th>W-L</th><th class="pf">PF</th></tr>
+            <tr class="in"><td class="rk"><i>1</i></td><td class="tm">The WillieNillies <em>bye</em></td><td class="wl">12-2</td><td class="pf">1762.82</td></tr>
+            <tr class="in"><td class="rk"><i>2</i></td><td class="tm">Texas Tornado&#8217;s Bush</td><td class="wl">12-2</td><td class="pf">1708.66</td></tr>
+            <tr class="in"><td class="rk"><i>3</i></td><td class="tm">No Gold, All Glory</td><td class="wl">10-4</td><td class="pf">1758.08</td></tr>
+            <tr class="in"><td class="rk"><i>4</i></td><td class="tm">Backdoor Heat</td><td class="wl">7-7</td><td class="pf">1656.14</td></tr>
+            <tr class="in"><td class="rk"><i>5</i></td><td class="tm">Jackin&#8217; Goff</td><td class="wl">7-7</td><td class="pf">1629.20</td></tr>
+            <tr class="in"><td class="rk"><i>6</i></td><td class="tm">Rumpled Fourskin</td><td class="wl">7-7</td><td class="pf">1514.16</td></tr>
+            <tr class="wc"><td class="rk"><i>WC</i></td><td class="tm">Fart Toot Squeek <em>in on points</em></td><td class="wl">6-8</td><td class="pf">1660.90</td></tr>
+            <tr class="out"><td class="rk"><i>8</i></td><td class="tm">H-Town Holy Rollers</td><td class="wl">5-9</td><td class="pf">1510.16</td></tr>
+            <tr class="out"><td class="rk"><i>9</i></td><td class="tm">Boom Baum</td><td class="wl">5-9</td><td class="pf">1474.08</td></tr>
+            <tr class="out"><td class="rk"><i>10</i></td><td class="tm">Peens Bound n Down</td><td class="wl">5-9</td><td class="pf">1351.10</td></tr>
+            <tr class="out"><td class="rk"><i>11</i></td><td class="tm">The Guy Next Door</td><td class="wl">4-10</td><td class="pf">1532.28</td></tr>
+            <tr class="out"><td class="rk"><i>12</i></td><td class="tm">The Scott Ramsays</td><td class="wl">4-10</td><td class="pf">1212.42</td></tr>
+          </table>
+        </div>
+        <div class="col">
+          <h2 class="sbh">Champeens &#183; Week 14</h2>
+          <div class="res"><b>Jerry GM + Jerry Owner</b><span class="sc">131.94</span><span class="l">Prime Lime Time</span><span class="sc l">129.78</span></div>
+          <div class="res"><b>Chase Is My Leader</b><span class="sc">131.82</span><span class="l">Cowboys December Dirges</span><span class="sc l">115.58</span></div>
+          <div class="res"><b>Carlie Irsay</b><span class="sc">129.84</span><span class="l">Mac Attack</span><span class="sc l">85.28</span></div>
+          <div class="res"><b>OKC Schlegstas</b><span class="sc">126.44</span><span class="l">Celery sticks</span><span class="sc l">97.36</span></div>
+          <div class="res"><b>Amburgers</b><span class="sc">95.96</span><span class="l">The Jackal</span><span class="sc l">80.74</span></div>
+          <div class="res"><b>Neaux Gold, All Glory</b><span class="sc">95.24</span><span class="l">Otter</span><span class="sc l">93.50</span></div>
+          <table class="st" data-flight="Champeens">
+            <tr><th>Seed</th><th class="tm">Champeens &#183; final</th><th>W-L</th><th class="pf">PF</th></tr>
+            <tr class="in"><td class="rk"><i>1</i></td><td class="tm">Amburgers <em>bye</em></td><td class="wl">12-2</td><td class="pf">1698.38</td></tr>
+            <tr class="in"><td class="rk"><i>2</i></td><td class="tm">Chase Is My Leader</td><td class="wl">11-3</td><td class="pf">1647.22</td></tr>
+            <tr class="in"><td class="rk"><i>3</i></td><td class="tm">Cowboys December Dirges</td><td class="wl">8-6</td><td class="pf">1633.10</td></tr>
+            <tr class="in"><td class="rk"><i>4</i></td><td class="tm">Carlie Irsay</td><td class="wl">8-6</td><td class="pf">1461.00</td></tr>
+            <tr class="in"><td class="rk"><i>5</i></td><td class="tm">OKC Schlegstas</td><td class="wl">7-7</td><td class="pf">1536.98</td></tr>
+            <tr class="in"><td class="rk"><i>6</i></td><td class="tm">Otter</td><td class="wl">7-7</td><td class="pf">1493.66</td></tr>
+            <tr class="wc ins"><td class="rk"><i>WC</i></td><td class="tm">Prime Lime Time <em>in on points</em></td><td class="wl">4-10</td><td class="pf">1593.64</td></tr>
+            <tr class="out"><td class="rk"><i>7</i></td><td class="tm">Neaux Gold, All Glory</td><td class="wl">6-8</td><td class="pf">1583.98</td></tr>
+            <tr class="out"><td class="rk"><i>8</i></td><td class="tm">Mac Attack</td><td class="wl">6-8</td><td class="pf">1511.10</td></tr>
+            <tr class="out"><td class="rk"><i>9</i></td><td class="tm">Jerry GM + Jerry Owner</td><td class="wl">5-9</td><td class="pf">1538.40</td></tr>
+            <tr class="out"><td class="rk"><i>10</i></td><td class="tm">Celery sticks</td><td class="wl">5-9</td><td class="pf">1458.16</td></tr>
+            <tr class="out"><td class="rk"><i>11</i></td><td class="tm">The Jackal</td><td class="wl">5-9</td><td class="pf">1328.32</td></tr>
+            <tr class="out wcreal"><td class="rk"><i>12</i></td><td class="tm">Prime Lime Time <em>yes, same team</em></td><td class="wl">4-10</td><td class="pf">1593.64</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="spacer"></div>
+      <div class="row-fixed desk">
+        <div class="poll">
+          <small>The Desk in brief</small>
+          <p class="pq">Extend the trade deadline to Week 14?</p>
+          <div class="pb"><span>No</span><i style="width:100%;"></i><b>7</b></div>
+          <div class="pb yes"><span>Yes</span><i style="width:28.6%;"></i><b>2</b></div>
+        </div>
+        <div class="dq">
+          <p class="big">&#8220;we will have mandatory trades weekly for 17 weeks&#8221; <small>Boom, on the league he wants next</small></p>
+          <p class="mid">&#8220;Well at least I know who the 2nd vote for yes is.&#8221; <small>Rumpled Fourskin</small></p>
+        </div>
+      </div>
+    </div>
+    <div class="folio"><span>Scoreboards &#183; The Ransom</span><span class="pg">W14 &#183; 10</span></div>
+  </div>
+</section>
+<section class="page w14 p-pointafter">
+  <div class="page-inner">
+    <div class="runhead"><span class="sec">Point After</span><span class="iss">WEEK 14 &#183; The Last Word</span></div>
+    <div class="flow">
+      <h1 class="kit">What to Pack for Relegation</h1>
+      <div class="pack"><span>Preparation H ointment</span><span>Hemorrhoid wipes, 192 count</span><span>Hemorrhoid cream</span></div>
+      <div class="hero">
+        <img src="assets/week-14/w14_pharmacy.jpg" alt="" style="width:250px;height:444px"/>
+        <div class="h-r">
+          <div class="h-by">Amburgers, relegated last year</div>
+          <div class="h-q">&#8220;For those in the relegation zone that may be staring peens in the face&#8230;. Take it from me. Stock up NOW!&#8221;</div>
+          <div class="h-by r">Jerry</div>
+          <div class="h-raw">&#8220;Raw dog it like a man&#8221;</div>
+        </div>
+      </div>
+      <div class="relrace">
+        <div class="rr-h2"><b>Who is packing</b><span>Everyone keeps half their points. Three weeks left. <em>Top three stay up.</em></span></div>
+        <div class="rr-row"><span class="n">1</span><span class="tm">The Guy Next Door</span><span class="bar"><i style="width:95.8%"></i></span><span class="pts">766.14</span></div>
+        <div class="rr-row"><span class="n">2</span><span class="tm">H Town</span><span class="bar"><i style="width:94.4%"></i></span><span class="pts">755.08</span></div>
+        <div class="rr-row"><span class="n">3</span><span class="tm">Boom</span><span class="bar"><i style="width:92.1%"></i></span><span class="pts">737.04</span></div>
+        <div class="rr-line"><span>The line</span></div>
+        <div class="rr-row"><span class="n">4</span><span class="tm">Peens Bound n Down</span><span class="bar"><i style="width:84.4%"></i></span><span class="pts">675.55</span></div>
+        <div class="rr-row"><span class="n">5</span><span class="tm">The Scott Ramsays</span><span class="bar"><i style="width:75.8%"></i></span><span class="pts">606.21</span></div>
+        <div class="rr-f"><span class="err">!</span><span class="eq">&#8220;Tapping on relegation tab crashes the app atm (possibly a feature not a bug)&#8221;</span><span class="eb">Amburgers</span></div>
+      </div>
+
+      <div class="spacer"></div>
+      <div class="colophon">LANA STRAW WEEKLY &#183; Week 14, 2026 &#183; Closed Dec. 16. Quotes are verbatim from the Discord and the League of Record podcast. Scores and standings: ESPN.</div>
+    </div>
+    <div class="folio"><span>Point After</span><span class="pg">W14 &#183; 11</span></div>
   </div>
 </section>
 
